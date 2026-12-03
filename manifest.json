@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "notes": "Test update: buttons say UPD",
+ "files": [
+  {
+   "path": "gamedata/text/localization/lan_en_us.yaml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
+   "sha256": "9703ee8a7ada2fe70f30a2bc6aa50f5abf08ed3503762932d15cff2d393d1669"
+  },
+  {
+   "path": "gamedata/text/localization/lan_en_us",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
+   "sha256": "9703ee8a7ada2fe70f30a2bc6aa50f5abf08ed3503762932d15cff2d393d1669"
+  }
+ ]
+}

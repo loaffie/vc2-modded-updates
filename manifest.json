@@ -1,16 +1,38 @@
 {
- "version": 1,
- "notes": "Test update: buttons say UPD",
+ "version": 2,
+ "notes": "New ending: floors 35 to 40",
  "files": [
+  {
+   "path": "gamedata/text/localization/lan_en_us",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us",
+   "sha256": "177f8c8a998b8e1155b05e2db3a4d9a9e0c9ce8d24802a783e6c9beab563f18c"
+  },
   {
    "path": "gamedata/text/localization/lan_en_us.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
-   "sha256": "9703ee8a7ada2fe70f30a2bc6aa50f5abf08ed3503762932d15cff2d393d1669"
+   "sha256": "177f8c8a998b8e1155b05e2db3a4d9a9e0c9ce8d24802a783e6c9beab563f18c"
   },
   {
-   "path": "gamedata/text/localization/lan_en_us",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
-   "sha256": "9703ee8a7ada2fe70f30a2bc6aa50f5abf08ed3503762932d15cff2d393d1669"
+   "path": "gamedata/generator_data/default/quests",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
+   "sha256": "7d00a44ffcb0be480c112d80af0fa3f3c926767a91c369d28136e4c8f7329965"
+  },
+  {
+   "path": "gamedata/generator_data/default/quests.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
+   "sha256": "7d00a44ffcb0be480c112d80af0fa3f3c926767a91c369d28136e4c8f7329965"
+  }
+ ],
+ "test_files": [
+  {
+   "path": "gamedata/generator_data/default/quests",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/generator_data/default/quests",
+   "sha256": "88582cb02eb5e6e143f1eab2f23d680d021c26b2e5608876b3df9d4bfea3744a"
+  },
+  {
+   "path": "gamedata/generator_data/default/quests.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/generator_data/default/quests.xml",
+   "sha256": "88582cb02eb5e6e143f1eab2f23d680d021c26b2e5608876b3df9d4bfea3744a"
   }
  ]
 }

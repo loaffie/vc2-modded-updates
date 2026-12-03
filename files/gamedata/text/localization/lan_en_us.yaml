@@ -39,7 +39,7 @@ GUI:
   Buttons:
     Archive:
       Boost: "Boost"
-    Back: "UPD Back"
+    Back: "Back"
     BigLater: "Later"
     BigYes: "Yes"
     BoosterPack:
@@ -50,10 +50,10 @@ GUI:
     BuyOst: "BUY OST"
     BuyUpgradeKits: "Buy Upgrade Kits"
     Cancel: "Cancel"
-    Close: "UPD Close"
+    Close: "Close"
     Collect: "Collect"
     Compare: "Compare"
-    Continue: "UPD Continue"
+    Continue: "Continue"
     Details: "Details"
     DontAskAgain: "Never"
     Download: "Download"
@@ -65,9 +65,9 @@ GUI:
     GetFree: "GET FREE"
     Improve: "Improve"
     Later: "Later"
-    Next: "UPD Next"
+    Next: "Next"
     'No': "No"
-    Ok: "UPD OK"
+    Ok: "OK"
     QuestWindow:
       QuestLog: "View questlog"
     Reanimate: "Reanimate"
@@ -2037,6 +2037,35 @@ Quests:
     RewardVisualName: " %1"
     StartDialogTitle: "New Assignment: Server Access"
     VisualName: "Server Access"
+  Surface:
+    CompleteNotificationText: "Assignment complete: Surface Access"
+    Description: "Reach floor 40 and find the way out."
+    FinalMessage: "The date on the screen says 2168. SAM whispers: \"Which one of us is the copy?\""
+    FinalTitle: "To be continued"
+    Next: "NEXT"
+    Objective: "Reach floor 35, then keep going deeper."
+    RewardVisualName: " %1"
+    StartMessage: "Scan complete. Your DNA is clean. There was never any mutation. Reach floor 35. I will show you the way out."
+    StartDialogTitle: "New Assignment: Surface Access"
+    VisualName: "Surface Access"
+    S0:
+      Message: "The decontamination chamber is not on any map. It was never built. Keep going."
+      Title: "Floor 35"
+    S1:
+      Message: "Subject 01, return to your station. This is not a request."
+      Title: "Incoming transmission"
+    S2:
+      Message: "I cut his link. He cannot hear us now."
+      Title: "Link cut"
+    S3:
+      Message: "Surface access: one fl... floor remaining."
+      Title: "Surface access"
+    S4:
+      Message: "This is not the surface. These are tubes. Every one has a number on it."
+      Title: "Wrong place"
+    S5:
+      Message: "Subject 01. I found your tube. It is still running."
+      Title: "Tube 01"
   FindCapsules:
     CompleteNotificationText: "Assignment complete: Reagents"
     Description: "Find decontaminating agents at floors %1-%2"

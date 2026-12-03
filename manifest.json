@@ -1,6 +1,6 @@
 {
- "version": 2,
- "notes": "New ending: floors 35 to 40",
+ "version": 3,
+ "notes": "Fix: quest start conditions",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -15,24 +15,24 @@
   {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
-   "sha256": "7d00a44ffcb0be480c112d80af0fa3f3c926767a91c369d28136e4c8f7329965"
+   "sha256": "e2306a548f8a65ce6a5b154708ae582899329b5cc8f9dcb20bb08157a570de1d"
   },
   {
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
-   "sha256": "7d00a44ffcb0be480c112d80af0fa3f3c926767a91c369d28136e4c8f7329965"
+   "sha256": "e2306a548f8a65ce6a5b154708ae582899329b5cc8f9dcb20bb08157a570de1d"
   }
  ],
  "test_files": [
   {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/generator_data/default/quests",
-   "sha256": "88582cb02eb5e6e143f1eab2f23d680d021c26b2e5608876b3df9d4bfea3744a"
+   "sha256": "c35503f2670d05d1fa76f2e2eac3b12e036ae4094366987bc5ffbc5d7b28ad57"
   },
   {
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/generator_data/default/quests.xml",
-   "sha256": "88582cb02eb5e6e143f1eab2f23d680d021c26b2e5608876b3df9d4bfea3744a"
+   "sha256": "c35503f2670d05d1fa76f2e2eac3b12e036ae4094366987bc5ffbc5d7b28ad57"
   }
  ]
 }

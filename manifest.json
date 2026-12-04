@@ -1,6 +1,6 @@
 {
- "version": 9,
- "notes": "Floors 39-40: hardest rooms; floor 40 cryo-tube ending cutscene",
+ "version": 10,
+ "notes": "Floors 39-40: five new hand-made rooms",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -15,12 +15,12 @@
   {
    "path": "gamedata/generator_data/zone2/room_properties",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties",
-   "sha256": "82ab7b53bd156c6286b5caa8059e47f322c066892ea2a5a4e20cdc926dbf7c28"
+   "sha256": "14ff6dc7662dc3249b0bf9b86c4f44981f38c8ed987b407ad2091c244487cf2e"
   },
   {
    "path": "gamedata/generator_data/zone2/room_properties.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties.xml",
-   "sha256": "82ab7b53bd156c6286b5caa8059e47f322c066892ea2a5a4e20cdc926dbf7c28"
+   "sha256": "14ff6dc7662dc3249b0bf9b86c4f44981f38c8ed987b407ad2091c244487cf2e"
   },
   {
    "path": "gamedata/generator_data/zone2/zone_balance",
@@ -51,6 +51,56 @@
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
    "sha256": "90a1acea08c80c9d30ac73f5a9ed4d1ed37b93abf66c64a2e24dcf9d7d6a0559"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_39_descent",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_39_descent",
+   "sha256": "cf2329167ff110474dd65e2baeaa3930ac743aa20ce0402f21d1cd5f863e146e"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_39_descent.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_39_descent.xml",
+   "sha256": "cf2329167ff110474dd65e2baeaa3930ac743aa20ce0402f21d1cd5f863e146e"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_39_gauntlet",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_39_gauntlet",
+   "sha256": "6837d388b0a19705e8194cc74e06cf1d286af9b33ca589e5e6f22f4d0d51dcfe"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_39_gauntlet.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_39_gauntlet.xml",
+   "sha256": "6837d388b0a19705e8194cc74e06cf1d286af9b33ca589e5e6f22f4d0d51dcfe"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_39_vaults",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_39_vaults",
+   "sha256": "7ff3d590bb05825149f3797b47c019baa7e39af6871772bc7349c6173cb0d23f"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_39_vaults.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_39_vaults.xml",
+   "sha256": "7ff3d590bb05825149f3797b47c019baa7e39af6871772bc7349c6173cb0d23f"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_40_crossfire",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_40_crossfire",
+   "sha256": "dc4297b1508261ef9eb9302a4da32cf39081e1487ed2cce77c02eea4fed3ba31"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_40_crossfire.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_40_crossfire.xml",
+   "sha256": "dc4297b1508261ef9eb9302a4da32cf39081e1487ed2cce77c02eea4fed3ba31"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_40_last",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_40_last",
+   "sha256": "14770cd26fd1575b7cd2a798da8278626b0587254f5638d892a78158daca9160"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_40_last.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_40_last.xml",
+   "sha256": "14770cd26fd1575b7cd2a798da8278626b0587254f5638d892a78158daca9160"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",

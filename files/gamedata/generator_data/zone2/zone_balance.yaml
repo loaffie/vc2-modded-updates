@@ -1,7 +1,7 @@
 Floor:
   CommonRooms:
-    38: 3
-    39: 2
+    39: 3
+    40: 2
     15: 4
     16: 4
     Default: 5
@@ -11,14 +11,14 @@ Floor:
     0:       {EMP: 9, Teleport: 9}
     Default: {EMP: 2, Teleport: 2}
   Forks:
-    38: {ForksOverall: {Min: 0, Max: 0}, NoKeyEasy: {Min: 0, Max: 0}, NoKeyHard: {Min: 0, Max: 0}, BlueLock: {Min: 0, Max: 0}, YellowLock: {Min: 0, Max: 0}, RedLock: {Min: 0, Max: 0}}
     39: {ForksOverall: {Min: 0, Max: 0}, NoKeyEasy: {Min: 0, Max: 0}, NoKeyHard: {Min: 0, Max: 0}, BlueLock: {Min: 0, Max: 0}, YellowLock: {Min: 0, Max: 0}, RedLock: {Min: 0, Max: 0}}
+    40: {ForksOverall: {Min: 0, Max: 0}, NoKeyEasy: {Min: 0, Max: 0}, NoKeyHard: {Min: 0, Max: 0}, BlueLock: {Min: 0, Max: 0}, YellowLock: {Min: 0, Max: 0}, RedLock: {Min: 0, Max: 0}}
     15: {ForksOverall: {Min: 3, Max: 5}, NoKeyEasy: {Min: 0, Max: 4}, NoKeyHard: {Min: 0, Max: 0}, BlueLock: {Min: 2, Max: 2}, YellowLock: {Min: 0, Max: 0}, RedLock: {Min: 0, Max: 0}}
     16: {ForksOverall: {Min: 3, Max: 5}, NoKeyEasy: {Min: 0, Max: 4}, NoKeyHard: {Min: 0, Max: 0}, BlueLock: {Min: 2, Max: 2}, YellowLock: {Min: 0, Max: 0}, RedLock: {Min: 0, Max: 0}}
     Default: {ForksOverall: {Min: 3, Max: 6}, NoKeyEasy: {Min: 0, Max: 2}, NoKeyHard: {Min: 0, Max: 2}, BlueLock: {Min: 3, Max: 4}, YellowLock: {Min: 0, Max: 0}, RedLock: {Min: 0, Max: 0}}
   Keys:
-    38: {Blue: 0, Yellow: 0, Red: 0}
     39: {Blue: 0, Yellow: 0, Red: 0}
+    40: {Blue: 0, Yellow: 0, Red: 0}
     Default:  {Blue: '{1 + ?getBalance[StarBuffs,ExtraFloorKeysAmount] * <StarBuffs.ExtraFloorKeys>}', Yellow: 0, Red: 0}
   Traps:
     Balls:

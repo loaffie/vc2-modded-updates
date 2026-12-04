@@ -1,66 +1,66 @@
 {
- "version": 14,
- "notes": "Fix floor 39 not loading; story messages follow the start floor",
+ "version": 15,
+ "notes": "Ending on floor 40 (was 39); new ending scene and lines",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us",
-   "sha256": "7f79c5913a6d348c62a9a065a009fd3c0d3c5d11fa119be5dfeb85b6429c46a1"
+   "sha256": "0c1b79b044006183322e1eeb9c3e12054baec650c132be790e9539f794a4f920"
   },
   {
    "path": "gamedata/text/localization/lan_en_us.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
-   "sha256": "7f79c5913a6d348c62a9a065a009fd3c0d3c5d11fa119be5dfeb85b6429c46a1"
+   "sha256": "0c1b79b044006183322e1eeb9c3e12054baec650c132be790e9539f794a4f920"
   },
   {
    "path": "gamedata/generator_data/zone2/room_properties",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties",
-   "sha256": "8364a1df373ee43819711735b6f4b74da683d2c905c825308db350b23909ac32"
+   "sha256": "91867d28e94e4b745f6c0bb7fcdcd3540616d650f8572f5185716d149b8a20e2"
   },
   {
    "path": "gamedata/generator_data/zone2/room_properties.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties.xml",
-   "sha256": "8364a1df373ee43819711735b6f4b74da683d2c905c825308db350b23909ac32"
+   "sha256": "91867d28e94e4b745f6c0bb7fcdcd3540616d650f8572f5185716d149b8a20e2"
   },
   {
    "path": "gamedata/generator_data/zone2/zone_balance",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/zone_balance",
-   "sha256": "e34268d051ab7eec286a143316eac02d17f7d2dee38f2690e2682266674a16c9"
+   "sha256": "be2de8503e687178b273de536d26a03b7fc0943792ed0d3056147cf4f94580c2"
   },
   {
    "path": "gamedata/generator_data/zone2/zone_balance.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/zone_balance.yaml",
-   "sha256": "e34268d051ab7eec286a143316eac02d17f7d2dee38f2690e2682266674a16c9"
+   "sha256": "be2de8503e687178b273de536d26a03b7fc0943792ed0d3056147cf4f94580c2"
   },
   {
    "path": "gamedata/generator_data/default/generator",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator",
-   "sha256": "d57b8a93d046854c5a2167d35ad37d4c55d25107a5ab5ad60f76f766f4249e5f"
+   "sha256": "ab800d587acfe7d7bb576d6569c1e17468667071e1b89536d3ab3ff0146734b9"
   },
   {
    "path": "gamedata/generator_data/default/generator.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator.yaml",
-   "sha256": "d57b8a93d046854c5a2167d35ad37d4c55d25107a5ab5ad60f76f766f4249e5f"
+   "sha256": "ab800d587acfe7d7bb576d6569c1e17468667071e1b89536d3ab3ff0146734b9"
   },
   {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
-   "sha256": "90cd46af527e397d27b381c73c51f956cd4bde5dcd886720f57d1f718c9a2399"
+   "sha256": "50a321179ad9ef256596656fa7e91b1f9beaf2c4c2daf763ea4eb2786274156b"
   },
   {
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
-   "sha256": "90cd46af527e397d27b381c73c51f956cd4bde5dcd886720f57d1f718c9a2399"
+   "sha256": "50a321179ad9ef256596656fa7e91b1f9beaf2c4c2daf763ea4eb2786274156b"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "f435ffc05a649ecc59214dca1b24e96da3133cceacfcc743e60bcd9eb4bd687e"
+   "sha256": "1d0a1b30e0db31a1911c6b431c798a53675db3f2fcbbe376e2574d5604afa947"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "f435ffc05a649ecc59214dca1b24e96da3133cceacfcc743e60bcd9eb4bd687e"
+   "sha256": "1d0a1b30e0db31a1911c6b431c798a53675db3f2fcbbe376e2574d5604afa947"
   }
  ],
  "test_files": []

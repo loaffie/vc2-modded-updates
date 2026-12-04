@@ -605,21 +605,6 @@ StuntLastRoom:
       Conditions: [{ConditionType: ValuesEqual, Values: ['?getUserProperties[Zones].Current', 'Zone2']}]
       ConditionContent: [{ConditionType: LabelRange, Name: StuntZone2, Min: 1}]
   
-VC2Floor39:
-  Conditions:
-  - {ConditionType: ValuesEqual, Values: ['?getUserProperties[Zones].Current', 'Zone2']}
-  - {ConditionType: CounterRange, Name: ST_Floor, Namespace: ST_Default, Equal: 38}
-  Set: 1
-  NoShuffle: 1
-  BoxContent:
-    Middle:
-      Conditions: [{ConditionType: CounterRange, Name: ST_RoomNumber, Namespace: ST_Generator, Min: 1}, {ConditionType: CounterRange, Name: ST_RoomNumberReversed, Namespace: ST_Generator, Min: 2}]
-      ConditionContent: [{ConditionType: LabelRange, Name: VC2Hard39, Min: 1}, {ConditionType: LabelRange, Name: VC2Hard40, Max: 0}, {ConditionType: LabelRange, Name: VC2Ending, Max: 0}]
-    Finish:
-      Conditions: [{ConditionType: CounterRange, Name: ST_RoomNumberReversed, Namespace: ST_Generator, Equal: 1}]
-      ConditionContent: [{ConditionType: LabelRange, Name: VC2Ending, Max: 0}]
-    Start:
-      ConditionContent: [{ConditionType: LabelRange, Name: VC2Hard39, Max: 0}, {ConditionType: LabelRange, Name: VC2Hard40, Max: 0}, {ConditionType: LabelRange, Name: VC2Ending, Max: 0}]
 VC2Floor40:
   Conditions:
   - {ConditionType: ValuesEqual, Values: ['?getUserProperties[Zones].Current', 'Zone2']}
@@ -629,7 +614,22 @@ VC2Floor40:
   BoxContent:
     Middle:
       Conditions: [{ConditionType: CounterRange, Name: ST_RoomNumber, Namespace: ST_Generator, Min: 1}, {ConditionType: CounterRange, Name: ST_RoomNumberReversed, Namespace: ST_Generator, Min: 2}]
-      ConditionContent: [{ConditionType: LabelRange, Name: VC2Hard40, Min: 1}, {ConditionType: LabelRange, Name: VC2Hard39, Max: 0}, {ConditionType: LabelRange, Name: VC2Ending, Max: 0}]
+      ConditionContent: [{ConditionType: LabelRange, Name: VC2Hard40, Min: 1}, {ConditionType: LabelRange, Name: VC2Hard41, Max: 0}, {ConditionType: LabelRange, Name: VC2Ending, Max: 0}]
+    Finish:
+      Conditions: [{ConditionType: CounterRange, Name: ST_RoomNumberReversed, Namespace: ST_Generator, Equal: 1}]
+      ConditionContent: [{ConditionType: LabelRange, Name: VC2Ending, Max: 0}]
+    Start:
+      ConditionContent: [{ConditionType: LabelRange, Name: VC2Hard39, Max: 0}, {ConditionType: LabelRange, Name: VC2Hard40, Max: 0}, {ConditionType: LabelRange, Name: VC2Ending, Max: 0}]
+VC2Floor41:
+  Conditions:
+  - {ConditionType: ValuesEqual, Values: ['?getUserProperties[Zones].Current', 'Zone2']}
+  - {ConditionType: CounterRange, Name: ST_Floor, Namespace: ST_Default, Equal: 40}
+  Set: 1
+  NoShuffle: 1
+  BoxContent:
+    Middle:
+      Conditions: [{ConditionType: CounterRange, Name: ST_RoomNumber, Namespace: ST_Generator, Min: 1}, {ConditionType: CounterRange, Name: ST_RoomNumberReversed, Namespace: ST_Generator, Min: 2}]
+      ConditionContent: [{ConditionType: LabelRange, Name: VC2Hard41, Min: 1}, {ConditionType: LabelRange, Name: VC2Hard40, Max: 0}, {ConditionType: LabelRange, Name: VC2Ending, Max: 0}]
     Finish:
       Conditions: [{ConditionType: CounterRange, Name: ST_RoomNumberReversed, Namespace: ST_Generator, Equal: 1}]
       ConditionContent: [{ConditionType: LabelRange, Name: VC2Ending, Min: 1}]
@@ -640,6 +640,6 @@ VC2OtherFloors:
   - ConditionType: Or
     Content:
     - {ConditionType: ValuesEqual, Values: ['?getUserProperties[Zones].Current', 'Zone1']}
-    - {ConditionType: CounterRange, Name: ST_Floor, Namespace: ST_Default, Max: 37}
-    - {ConditionType: CounterRange, Name: ST_Floor, Namespace: ST_Default, Min: 40}
+    - {ConditionType: CounterRange, Name: ST_Floor, Namespace: ST_Default, Max: 38}
+    - {ConditionType: CounterRange, Name: ST_Floor, Namespace: ST_Default, Min: 41}
   ConditionContent: [{ConditionType: LabelRange, Name: VC2Hard39, Max: 0}, {ConditionType: LabelRange, Name: VC2Hard40, Max: 0}, {ConditionType: LabelRange, Name: VC2Ending, Max: 0}]

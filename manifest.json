@@ -1,6 +1,6 @@
 {
- "version": 23,
- "notes": "Ending: he startles, slumps, gets knocked down in the blackout, then gets up and runs.",
+ "version": 24,
+ "notes": "Ending: drones replaced by a lockdown: strobing lights, lamp chase, ceiling hatch opens.",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -55,12 +55,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "5f1a0d0c9e4808e4f2952f20f018f7bff23af9cf8e9ed6d76b2bd07b116aff99"
+   "sha256": "40661488ffa6c2e860ec3a2aac417ab93f5f149916d6a23f028f940ce7196831"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "5f1a0d0c9e4808e4f2952f20f018f7bff23af9cf8e9ed6d76b2bd07b116aff99"
+   "sha256": "40661488ffa6c2e860ec3a2aac417ab93f5f149916d6a23f028f940ce7196831"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",

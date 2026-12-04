@@ -1,6 +1,6 @@
 {
- "version": 36,
- "notes": "Ending: smooth get-up, no snaps",
+ "version": 37,
+ "notes": "Ending: full stand and pose before the card, knee sounds synced",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -105,12 +105,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "5644b5fb37a0c48e379e9730f40a70c724c691c7e7deac48a1629ff0b8d22d2b"
+   "sha256": "f16f2605b90afee93f597cf388daec23685f9e4ec8452a5cbea035701cdcd073"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "5644b5fb37a0c48e379e9730f40a70c724c691c7e7deac48a1629ff0b8d22d2b"
+   "sha256": "f16f2605b90afee93f597cf388daec23685f9e4ec8452a5cbea035701cdcd073"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",

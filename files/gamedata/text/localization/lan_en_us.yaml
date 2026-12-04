@@ -2044,7 +2044,7 @@ Quests:
     FinalTitle: "To be continued"
     Next: "NEXT"
     Objective: "Reach floor 35, then keep going deeper."
-    RewardVisualName: " %1"
+    RewardVisualName: "Upgrade Kit"
     StartMessage: "Scan complete. Your DNA is clean. There was never any mutation. Reach floor 35. I will show you the way out."
     StartDialogTitle: "New Assignment: Surface Access"
     VisualName: "Surface Access"

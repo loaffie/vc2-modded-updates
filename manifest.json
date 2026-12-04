@@ -1,16 +1,16 @@
 {
- "version": 7,
- "notes": "Surface Access starts on the floor screen",
+ "version": 8,
+ "notes": "Fix Surface Access reward name",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us",
-   "sha256": "177f8c8a998b8e1155b05e2db3a4d9a9e0c9ce8d24802a783e6c9beab563f18c"
+   "sha256": "5219c9ebe407e5b8facee53f146d2e8b325c4ca7bcc46322250b4b6c363a6a97"
   },
   {
    "path": "gamedata/text/localization/lan_en_us.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
-   "sha256": "177f8c8a998b8e1155b05e2db3a4d9a9e0c9ce8d24802a783e6c9beab563f18c"
+   "sha256": "5219c9ebe407e5b8facee53f146d2e8b325c4ca7bcc46322250b4b6c363a6a97"
   },
   {
    "path": "gamedata/generator_data/default/quests",

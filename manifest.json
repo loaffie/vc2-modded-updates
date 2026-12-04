@@ -1,6 +1,6 @@
 {
- "version": 31,
- "notes": "Ending: grounded kneel, sits back on heels",
+ "version": 32,
+ "notes": "Ending: grounded kneel, sits back on heels, synced knee sounds",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -13,6 +13,36 @@
    "sha256": "8cbaebcf2d248dacbe6bae99f4a6d22ac152580c8461c3c597f2dedf43d22978"
   },
   {
+   "path": "gamedata/generator_data/zone2/room_properties",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties",
+   "sha256": "b36701adaac0a2f160673175d053283ee1f6fa8830de224accc89031e65c7e33"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/room_properties.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties.xml",
+   "sha256": "b36701adaac0a2f160673175d053283ee1f6fa8830de224accc89031e65c7e33"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/zone_balance",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/zone_balance",
+   "sha256": "87f18136ac08bde9ddcd1e7d78d24ba5bb975b4be60262cb39268d9fc3d2a2b4"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/zone_balance.yaml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/zone_balance.yaml",
+   "sha256": "87f18136ac08bde9ddcd1e7d78d24ba5bb975b4be60262cb39268d9fc3d2a2b4"
+  },
+  {
+   "path": "gamedata/generator_data/default/generator",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator",
+   "sha256": "ab800d587acfe7d7bb576d6569c1e17468667071e1b89536d3ab3ff0146734b9"
+  },
+  {
+   "path": "gamedata/generator_data/default/generator.yaml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator.yaml",
+   "sha256": "ab800d587acfe7d7bb576d6569c1e17468667071e1b89536d3ab3ff0146734b9"
+  },
+  {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
    "sha256": "e7b62086698efac8bf3f3d36b885142f55d370653574b0aab3a8c75c5762f561"
@@ -21,6 +51,76 @@
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
    "sha256": "e7b62086698efac8bf3f3d36b885142f55d370653574b0aab3a8c75c5762f561"
+  },
+  {
+   "path": "gamedata/animations/cs_end_defiant.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_defiant.bytes",
+   "sha256": "2c80c0bdaa47626b7f5316e0edd6903e04623ce9b1ddec8c3434cedb2957e7b8"
+  },
+  {
+   "path": "gamedata/animations/cs_end_defiant_idle.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_defiant_idle.bytes",
+   "sha256": "ece5c76926bed99e329793d26e582f9491d3e76d4637d39ee2898f8494577f08"
+  },
+  {
+   "path": "gamedata/animations/cs_end_despair.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_despair.bytes",
+   "sha256": "77cac30c9c2af11d0da3a6a9191921a4adb0ace11b8f683db5593967ab9c99f6"
+  },
+  {
+   "path": "gamedata/animations/cs_end_despair_idle.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_despair_idle.bytes",
+   "sha256": "7e22a1054cc78ef48dbc81847265b33e7332ba0dc42303d301e871a2a327f196"
+  },
+  {
+   "path": "gamedata/animations/cs_end_lean.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_lean.bytes",
+   "sha256": "ca49c5a5a4489bb1976b60ba02df25d283f9afd547f81260a9ffd4a398f69ddd"
+  },
+  {
+   "path": "gamedata/animations/cs_end_lean_idle.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_lean_idle.bytes",
+   "sha256": "93d349fc8099c29650867d50ecad25ebc2b42402840bcbc56ceb051d0b6d8dd8"
+  },
+  {
+   "path": "gamedata/animations/cs_end_recoil.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_recoil.bytes",
+   "sha256": "ad0dff872f8bfcecd32781c91f1d1966cb3f3b49cbe2bbfb96b0a54b4c41ab52"
+  },
+  {
+   "path": "gamedata/animations/cs_end_recoil_idle.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_recoil_idle.bytes",
+   "sha256": "8e4eb6ad6863190521eafb583a8aca36c9a5f2efecec73122aed8fee549f9d71"
+  },
+  {
+   "path": "gamedata/animations/cs_end_rise.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_rise.bytes",
+   "sha256": "e05a2bac10b92140e8e147a02cf74d35ac9ba7eaaff40c75341cd049a9b4cb2d"
+  },
+  {
+   "path": "gamedata/animations/cs_end_rise_idle.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_rise_idle.bytes",
+   "sha256": "4070d906efc04dbc379c452400b3451a52b711e1f6e0a227af7e1819815f7b68"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
+   "sha256": "84137fb5c58354a9ec4860b31d9b4080d5f78b09d711061aed79578324e5ea31"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
+   "sha256": "84137fb5c58354a9ec4860b31d9b4080d5f78b09d711061aed79578324e5ea31"
+  },
+  {
+   "path": "gamedata/run_data/libraries/moves_new",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new",
+   "sha256": "89b4804f7cfdc0816fd6e61668934da73b72606ec889ba1c76952741fecb668f"
+  },
+  {
+   "path": "gamedata/run_data/libraries/moves_new.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
+   "sha256": "89b4804f7cfdc0816fd6e61668934da73b72606ec889ba1c76952741fecb668f"
   }
  ],
  "test_files": []

@@ -1,6 +1,6 @@
 {
- "version": 4,
- "notes": "Ending: floors 35 to 40",
+ "version": 5,
+ "notes": "Fix Surface Access quest start; dialogs show on the floor screen",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -15,12 +15,12 @@
   {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
-   "sha256": "e2306a548f8a65ce6a5b154708ae582899329b5cc8f9dcb20bb08157a570de1d"
+   "sha256": "51453fdeb6668c927ff3dc2bc6d05f9a323cce893f3ba67eb633d6d357f8dae6"
   },
   {
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
-   "sha256": "e2306a548f8a65ce6a5b154708ae582899329b5cc8f9dcb20bb08157a570de1d"
+   "sha256": "51453fdeb6668c927ff3dc2bc6d05f9a323cce893f3ba67eb633d6d357f8dae6"
   }
  ],
  "test_files": []

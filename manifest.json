@@ -1,6 +1,6 @@
 {
- "version": 34,
- "notes": "Ending: no more hip stretch in the turn, kneeling feet tucked properly",
+ "version": 35,
+ "notes": "Ending: flat feet after standing up",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -95,12 +95,12 @@
   {
    "path": "gamedata/animations/cs_end_rise.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_rise.bytes",
-   "sha256": "39ecedce6aa259ef774ea22f458135d1a9e33722d0698e25498ecc1aed3c67a3"
+   "sha256": "da86d7248c209970e3589e3e4e124a037e4de008f85bca88880fbc5fa5ec3952"
   },
   {
    "path": "gamedata/animations/cs_end_rise_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_rise_idle.bytes",
-   "sha256": "91d5c2926952755758082652b24eea9e771800ca38fec90297c36c1921b6223b"
+   "sha256": "9198651299c81f1ab17e4418c02509c102771cbcf5224f37fbf5359d280dc0e5"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",

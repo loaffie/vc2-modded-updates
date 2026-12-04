@@ -1,6 +1,6 @@
 {
- "version": 18,
- "notes": "Ending: smoother recoil.",
+ "version": 19,
+ "notes": "Ending animations: engine-style blending, real speed; he falls and gets back up.",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -55,62 +55,52 @@
   {
    "path": "gamedata/animations/cs_surface_guardidle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_guardidle.bytes",
-   "sha256": "13407bb886ad2607a5913f3ee35159a0491496c123c30bc44ed8509281c94697"
-  },
-  {
-   "path": "gamedata/animations/cs_surface_kneel.bytes",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_kneel.bytes",
-   "sha256": "0645fbb682ab86c558c57ab7231460ec8e5a2581291e86c7245e9046350dbbca"
-  },
-  {
-   "path": "gamedata/animations/cs_surface_kneelidle.bytes",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_kneelidle.bytes",
-   "sha256": "acc51970ca1af5758fbaa51bbd2d691a324ef87b9c589051b984428a4b3d0061"
+   "sha256": "b8d862de0be08c49b14e98dff01acf992fb9718129d8bfc46aecba72f15d3dd9"
   },
   {
    "path": "gamedata/animations/cs_surface_recoil.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_recoil.bytes",
-   "sha256": "a47807fae8fbec1848916508783ac065207b33230ce6105867ae32544bfdf105"
+   "sha256": "d94b953ec56dfd3a9e29b8affe32112526b6c631abdf1b932fe31ae7ce164dea"
   },
   {
    "path": "gamedata/animations/cs_surface_rise.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_rise.bytes",
-   "sha256": "b825306091e40d76cc6224dfe44d43949f0d8b67aabff58518ae635fed8bbc25"
+   "sha256": "3cf7235cbb6b0980c4b616d1a541b52a48a8ea706c364a542a7f140a03a0419d"
   },
   {
    "path": "gamedata/animations/cs_surface_riseidle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_riseidle.bytes",
-   "sha256": "9eb2c49bcfc5565d21335e0ad58df86e2e9a4ca11656975f35769f7dd69813af"
+   "sha256": "978fc7d3b3415a6a27684dd3246875f8e84bb330380f5a8adee5772130eb71f3"
   },
   {
    "path": "gamedata/animations/cs_surface_touch.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_touch.bytes",
-   "sha256": "9af336b3eda84102a0498f6c688cea8f60fc9a7bb29dddb6572604be6b00d0bf"
+   "sha256": "fd571da9f117d611276d7a7324d92e22f1c9bbd2b5d622ad478c20614e0bc3d6"
   },
   {
    "path": "gamedata/animations/cs_surface_touchidle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_touchidle.bytes",
-   "sha256": "42d7a45c2bf5cc198464a972362f4aca08559610bed99b025820bae3640b44c5"
+   "sha256": "2b2a6fb4637e04330d4268ce9f7455b86a38bf9682de68e413d96ba9c76c56ca"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "0272bb3d29a7d45180894fe6d5237df8ad6951811d4d8ac21724ff009c22e210"
+   "sha256": "e0ebcc4f6975ad5808976ac9c1e66b0771044e88f8f62cd56a5e656ebc84a095"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "0272bb3d29a7d45180894fe6d5237df8ad6951811d4d8ac21724ff009c22e210"
+   "sha256": "e0ebcc4f6975ad5808976ac9c1e66b0771044e88f8f62cd56a5e656ebc84a095"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new",
-   "sha256": "4796eb17091c9f0ad9fd12ea62e2d4fc4e8439f02c131d241a0e74aff1d7ae96"
+   "sha256": "e81367a0fa3b7e14182b9033814220652d20e4bb117ea39467209ff7899492f4"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
-   "sha256": "4796eb17091c9f0ad9fd12ea62e2d4fc4e8439f02c131d241a0e74aff1d7ae96"
+   "sha256": "e81367a0fa3b7e14182b9033814220652d20e4bb117ea39467209ff7899492f4"
   }
  ],
  "test_files": []

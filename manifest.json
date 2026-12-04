@@ -1,6 +1,6 @@
 {
- "version": 38,
- "notes": "Ending: card waits for the get-up to finish (any frame rate)",
+ "version": 39,
+ "notes": "Ending: card ~1.5 s after he stands; knee sounds synced",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -105,12 +105,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "6d2e99b5b9e6dc9271937962ce32ac01c2f90495cc979db6d36076c7de0216bd"
+   "sha256": "225bb84febe40d148073c3af39016a22156fff970cd7b65e7fe91122e5c0109b"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "6d2e99b5b9e6dc9271937962ce32ac01c2f90495cc979db6d36076c7de0216bd"
+   "sha256": "225bb84febe40d148073c3af39016a22156fff970cd7b65e7fe91122e5c0109b"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",

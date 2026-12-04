@@ -1,6 +1,6 @@
 {
- "version": 17,
- "notes": "Ending animations rebuilt from the game's motion capture.",
+ "version": 18,
+ "notes": "Ending: smoother recoil.",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -55,12 +55,12 @@
   {
    "path": "gamedata/animations/cs_surface_guardidle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_guardidle.bytes",
-   "sha256": "da325efc03a319cb3ae46462887f17ffdd1475d66996eeb3e02397d415c12418"
+   "sha256": "13407bb886ad2607a5913f3ee35159a0491496c123c30bc44ed8509281c94697"
   },
   {
    "path": "gamedata/animations/cs_surface_kneel.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_kneel.bytes",
-   "sha256": "2c4c342318e4bdba27776f2039a97abde659d5e5f4d6e14385f5fffd8de9824d"
+   "sha256": "0645fbb682ab86c558c57ab7231460ec8e5a2581291e86c7245e9046350dbbca"
   },
   {
    "path": "gamedata/animations/cs_surface_kneelidle.bytes",
@@ -70,7 +70,7 @@
   {
    "path": "gamedata/animations/cs_surface_recoil.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_recoil.bytes",
-   "sha256": "d5a5ab4e03ff3a9b0ad8d2b6c12bb4380b61771c8c3e7a5a0afb669bd651ce11"
+   "sha256": "a47807fae8fbec1848916508783ac065207b33230ce6105867ae32544bfdf105"
   },
   {
    "path": "gamedata/animations/cs_surface_rise.bytes",
@@ -105,12 +105,12 @@
   {
    "path": "gamedata/run_data/libraries/moves_new",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new",
-   "sha256": "93f803dd4efd9c7fa78c98f45692c3fae64fd28a54f778519d1d6206cb695062"
+   "sha256": "4796eb17091c9f0ad9fd12ea62e2d4fc4e8439f02c131d241a0e74aff1d7ae96"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
-   "sha256": "93f803dd4efd9c7fa78c98f45692c3fae64fd28a54f778519d1d6206cb695062"
+   "sha256": "4796eb17091c9f0ad9fd12ea62e2d4fc4e8439f02c131d241a0e74aff1d7ae96"
   }
  ],
  "test_files": []

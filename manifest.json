@@ -1,26 +1,66 @@
 {
- "version": 8,
- "notes": "Fix Surface Access reward name",
+ "version": 9,
+ "notes": "Floors 39-40: hardest rooms; floor 40 cryo-tube ending cutscene",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us",
-   "sha256": "5219c9ebe407e5b8facee53f146d2e8b325c4ca7bcc46322250b4b6c363a6a97"
+   "sha256": "7f79c5913a6d348c62a9a065a009fd3c0d3c5d11fa119be5dfeb85b6429c46a1"
   },
   {
    "path": "gamedata/text/localization/lan_en_us.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
-   "sha256": "5219c9ebe407e5b8facee53f146d2e8b325c4ca7bcc46322250b4b6c363a6a97"
+   "sha256": "7f79c5913a6d348c62a9a065a009fd3c0d3c5d11fa119be5dfeb85b6429c46a1"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/room_properties",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties",
+   "sha256": "82ab7b53bd156c6286b5caa8059e47f322c066892ea2a5a4e20cdc926dbf7c28"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/room_properties.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties.xml",
+   "sha256": "82ab7b53bd156c6286b5caa8059e47f322c066892ea2a5a4e20cdc926dbf7c28"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/zone_balance",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/zone_balance",
+   "sha256": "e34268d051ab7eec286a143316eac02d17f7d2dee38f2690e2682266674a16c9"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/zone_balance.yaml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/zone_balance.yaml",
+   "sha256": "e34268d051ab7eec286a143316eac02d17f7d2dee38f2690e2682266674a16c9"
+  },
+  {
+   "path": "gamedata/generator_data/default/generator",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator",
+   "sha256": "d57b8a93d046854c5a2167d35ad37d4c55d25107a5ab5ad60f76f766f4249e5f"
+  },
+  {
+   "path": "gamedata/generator_data/default/generator.yaml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator.yaml",
+   "sha256": "d57b8a93d046854c5a2167d35ad37d4c55d25107a5ab5ad60f76f766f4249e5f"
   },
   {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
-   "sha256": "088eb83aa4bd39a8ec25abfe46655af03572c61f6f87e3c0d8793af1efc8f5ae"
+   "sha256": "90a1acea08c80c9d30ac73f5a9ed4d1ed37b93abf66c64a2e24dcf9d7d6a0559"
   },
   {
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
-   "sha256": "088eb83aa4bd39a8ec25abfe46655af03572c61f6f87e3c0d8793af1efc8f5ae"
+   "sha256": "90a1acea08c80c9d30ac73f5a9ed4d1ed37b93abf66c64a2e24dcf9d7d6a0559"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
+   "sha256": "5a18ea8b099a5c367b004ab2e31269e85d2c157a8d5c59dc1d8541b146f6ba63"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
+   "sha256": "5a18ea8b099a5c367b004ab2e31269e85d2c157a8d5c59dc1d8541b146f6ba63"
   }
  ],
  "test_files": []

@@ -2048,6 +2048,10 @@ Quests:
     StartMessage: "Scan complete. Your DNA is clean. There was never any mutation. Reach floor 35. I will show you the way out."
     StartDialogTitle: "New Assignment: Surface Access"
     VisualName: "Surface Access"
+    E1: "Cryo tubes. The same ones you woke up in."
+    E2: "Tube 01 is still running. There is someone inside."
+    E3: "You were never the first, Subject 01. You were the backup."
+    E4: "He is lying. He has to be. Look at the face behind the glass."
     S0:
       Message: "The decontamination chamber is not on any map. It was never built. Keep going."
       Title: "Floor 35"
@@ -2064,8 +2068,8 @@ Quests:
       Message: "This is not the surface. These are tubes. Every one has a number on it."
       Title: "Wrong place"
     S5:
-      Message: "Subject 01. I found your tube. It is still running."
-      Title: "Tube 01"
+      Message: "Last floor. Follow the cold air. I will be waiting at the end."
+      Title: "Last floor"
   FindCapsules:
     CompleteNotificationText: "Assignment complete: Reagents"
     Description: "Find decontaminating agents at floors %1-%2"

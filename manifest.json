@@ -1,6 +1,6 @@
 {
- "version": 28,
- "notes": "Floor 40 ending: new hand-made animations (lean in, shock, anger, despair, getting back up)",
+ "version": 29,
+ "notes": "Ending: fixed feet, faster animations, synced to the dialogue",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -55,72 +55,72 @@
   {
    "path": "gamedata/animations/cs_end_defiant.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_defiant.bytes",
-   "sha256": "0cd218882a32081a64fc7cfee4a9a3e594b2331ea805e1f5e4a9b13ab5e7b66b"
+   "sha256": "537483d6279aad0cf65ef8c417a6f8cfbb0ffe6ef95a61b82ffef92bd93f81d8"
   },
   {
    "path": "gamedata/animations/cs_end_defiant_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_defiant_idle.bytes",
-   "sha256": "62cd08d0260a3e6866ef3a0ff97d69a589a1a73cdc02e5d3d6442350ec751924"
+   "sha256": "6971ed0fd8e0cfecb37d5b6ad69b05962df68f9ac6af326b50fb59d5f0840887"
   },
   {
    "path": "gamedata/animations/cs_end_despair.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_despair.bytes",
-   "sha256": "06039677131ce4ea0d4659ecdb04bf77d2e85f73b472d2af4ad1555671f7e263"
+   "sha256": "f9eb4d4b3d8dc93f7955cdceb9fc177e0bb2ffa4d6a7745883f0de311dd564d2"
   },
   {
    "path": "gamedata/animations/cs_end_despair_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_despair_idle.bytes",
-   "sha256": "d6f99608f0ace3141f2ef02a79dd18b12c9cdd3ccf8b2b81374e76206ec8ad52"
+   "sha256": "5fe526859c6fa6f3cae817f72475d4d27fb5ca8ccc892178d6cacc14773adb0c"
   },
   {
    "path": "gamedata/animations/cs_end_lean.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_lean.bytes",
-   "sha256": "69909e3fd37daf3ef7ffb2f790d8f04cfaf221e600879126f9d6d1b454ffcb2e"
+   "sha256": "1fa4c1a0da5278b6af29748279585bf4609c3cd615732ac02352873f9c7ec5c8"
   },
   {
    "path": "gamedata/animations/cs_end_lean_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_lean_idle.bytes",
-   "sha256": "f8cebf2d7bd1cc7810acb7ab41f3fbfbc50b6b0779b73996aad9de0408ca26ca"
+   "sha256": "cd4dd805c0052ccccf06d7e6fd0c65be6ca3ae4e01bc9d70d6d34dc25a712c24"
   },
   {
    "path": "gamedata/animations/cs_end_recoil.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_recoil.bytes",
-   "sha256": "34508e2074f998d9f1c722eee265615ac28be0fcfec05fe14aee4e1dba5b58a9"
+   "sha256": "dfdc6ac54ed555cb7d3169cd2d90391677781bc2de0467c3b588ffa503e7322a"
   },
   {
    "path": "gamedata/animations/cs_end_recoil_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_recoil_idle.bytes",
-   "sha256": "937e8e8fb4db612ae0c64eecb42407636223732a9b7a8298c9d9dcf19571ecf5"
+   "sha256": "41435247acfb022cdc980e8a58285e5387e495a377264546e432395c27b853bc"
   },
   {
    "path": "gamedata/animations/cs_end_rise.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_rise.bytes",
-   "sha256": "6ecbfc1ccfdb213685a8171896a47e4d8044e965eff1498f022bc684e658dc6a"
+   "sha256": "541f90088e51fd8d6b455dcf1b689707891da4ae18810d0416a7ded89d03c4f4"
   },
   {
    "path": "gamedata/animations/cs_end_rise_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_rise_idle.bytes",
-   "sha256": "5d4a2866c41440724f585f9f3454e22893cac3bc2a2c2f17ae73a9f15e79f0f5"
+   "sha256": "3e1138a1dcb86eb38abf5b9070bb33ddf8ccea53b0c373147bdf2087ffdf178a"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "0c9069f29051b335db79ca98c5076e05630cadeff2243408df81fb3212837974"
+   "sha256": "b82da328c5f5c22848d84f094b22f9c7c7de59470f3386e07f5668781901b9ed"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "0c9069f29051b335db79ca98c5076e05630cadeff2243408df81fb3212837974"
+   "sha256": "b82da328c5f5c22848d84f094b22f9c7c7de59470f3386e07f5668781901b9ed"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new",
-   "sha256": "6c68ac832a1721e637dd8b74942d6a80efc729bcd2c33edc464c2c189b151e60"
+   "sha256": "dfd3d1f55f877ec376b219ca51c1643ae9c1e3a0d55eaf893340115f654ea2af"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
-   "sha256": "6c68ac832a1721e637dd8b74942d6a80efc729bcd2c33edc464c2c189b151e60"
+   "sha256": "dfd3d1f55f877ec376b219ca51c1643ae9c1e3a0d55eaf893340115f654ea2af"
   }
  ],
  "test_files": []

@@ -1,6 +1,6 @@
 {
- "version": 10,
- "notes": "Floors 39-40: five new hand-made rooms",
+ "version": 11,
+ "notes": "Fix floor 39 not loading",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -15,12 +15,12 @@
   {
    "path": "gamedata/generator_data/zone2/room_properties",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties",
-   "sha256": "14ff6dc7662dc3249b0bf9b86c4f44981f38c8ed987b407ad2091c244487cf2e"
+   "sha256": "7aaaa13c1b38879b9e54e4fb915b5d162c4afc0efe93cd16fdb349c1c5862e9f"
   },
   {
    "path": "gamedata/generator_data/zone2/room_properties.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties.xml",
-   "sha256": "14ff6dc7662dc3249b0bf9b86c4f44981f38c8ed987b407ad2091c244487cf2e"
+   "sha256": "7aaaa13c1b38879b9e54e4fb915b5d162c4afc0efe93cd16fdb349c1c5862e9f"
   },
   {
    "path": "gamedata/generator_data/zone2/zone_balance",

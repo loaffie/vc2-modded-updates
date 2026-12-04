@@ -1,6 +1,6 @@
 {
- "version": 16,
- "notes": "Floor 40 ending: new animations, drones, longer scene. Needs test32 APK.",
+ "version": 17,
+ "notes": "Ending animations rebuilt from the game's motion capture.",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -55,42 +55,42 @@
   {
    "path": "gamedata/animations/cs_surface_guardidle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_guardidle.bytes",
-   "sha256": "35ab84b46cbb0e44cc66012d5ccf511800eaab61aeaa827bfa21e8eacb16d20c"
+   "sha256": "da325efc03a319cb3ae46462887f17ffdd1475d66996eeb3e02397d415c12418"
   },
   {
    "path": "gamedata/animations/cs_surface_kneel.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_kneel.bytes",
-   "sha256": "0dfe3fcfb44e83336c91090a79e961f782bcea0ca00fdf1c8703ac25776cb05d"
+   "sha256": "2c4c342318e4bdba27776f2039a97abde659d5e5f4d6e14385f5fffd8de9824d"
   },
   {
    "path": "gamedata/animations/cs_surface_kneelidle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_kneelidle.bytes",
-   "sha256": "f98e662e034fe69da6f6c51b89cc444513c3a22ed6e14403f7508904230f9d10"
+   "sha256": "acc51970ca1af5758fbaa51bbd2d691a324ef87b9c589051b984428a4b3d0061"
   },
   {
    "path": "gamedata/animations/cs_surface_recoil.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_recoil.bytes",
-   "sha256": "11523d173b81e674fd24afb9585a3c6aa9c1352acfc72fb7a2e0b1e795a5cb6a"
+   "sha256": "d5a5ab4e03ff3a9b0ad8d2b6c12bb4380b61771c8c3e7a5a0afb669bd651ce11"
   },
   {
    "path": "gamedata/animations/cs_surface_rise.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_rise.bytes",
-   "sha256": "c8075a6f0cabd46b06380a0babbfbb9f273df58c32b820bab0f44915599c9855"
+   "sha256": "b825306091e40d76cc6224dfe44d43949f0d8b67aabff58518ae635fed8bbc25"
   },
   {
    "path": "gamedata/animations/cs_surface_riseidle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_riseidle.bytes",
-   "sha256": "7ea0f2588894433c1f069d8e6e3dbeaed4c994876995d599bbf0befb44264d67"
+   "sha256": "9eb2c49bcfc5565d21335e0ad58df86e2e9a4ca11656975f35769f7dd69813af"
   },
   {
    "path": "gamedata/animations/cs_surface_touch.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_touch.bytes",
-   "sha256": "cc3d30a81042d0b855f4baec9e83571ddba2bce6de92375b393754fdfe378e64"
+   "sha256": "9af336b3eda84102a0498f6c688cea8f60fc9a7bb29dddb6572604be6b00d0bf"
   },
   {
    "path": "gamedata/animations/cs_surface_touchidle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_touchidle.bytes",
-   "sha256": "d013f2cbbe10d8a68caa96d77d29b592a00bb51b8a8c3a0341a92156c3ed35b8"
+   "sha256": "42d7a45c2bf5cc198464a972362f4aca08559610bed99b025820bae3640b44c5"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
@@ -105,12 +105,12 @@
   {
    "path": "gamedata/run_data/libraries/moves_new",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new",
-   "sha256": "2ae9b5ffac46083815e48f18b2dbd0aefd43201b4f9602f567211709cec6504f"
+   "sha256": "93f803dd4efd9c7fa78c98f45692c3fae64fd28a54f778519d1d6206cb695062"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
-   "sha256": "2ae9b5ffac46083815e48f18b2dbd0aefd43201b4f9602f567211709cec6504f"
+   "sha256": "93f803dd4efd9c7fa78c98f45692c3fae64fd28a54f778519d1d6206cb695062"
   }
  ],
  "test_files": []

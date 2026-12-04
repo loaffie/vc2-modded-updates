@@ -1,6 +1,6 @@
 {
- "version": 12,
- "notes": "Floors 39-40: game rooms, fixed hardest layouts; new maintenance-area ending",
+ "version": 14,
+ "notes": "Fix floor 39 not loading; story messages follow the start floor",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -15,12 +15,12 @@
   {
    "path": "gamedata/generator_data/zone2/room_properties",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties",
-   "sha256": "b63bf35ecd3877d19fe1b54bc0e0cab2d7c6240f5ef745f9cb304da62024c68d"
+   "sha256": "8364a1df373ee43819711735b6f4b74da683d2c905c825308db350b23909ac32"
   },
   {
    "path": "gamedata/generator_data/zone2/room_properties.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties.xml",
-   "sha256": "b63bf35ecd3877d19fe1b54bc0e0cab2d7c6240f5ef745f9cb304da62024c68d"
+   "sha256": "8364a1df373ee43819711735b6f4b74da683d2c905c825308db350b23909ac32"
   },
   {
    "path": "gamedata/generator_data/zone2/zone_balance",
@@ -45,12 +45,12 @@
   {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
-   "sha256": "90a1acea08c80c9d30ac73f5a9ed4d1ed37b93abf66c64a2e24dcf9d7d6a0559"
+   "sha256": "90cd46af527e397d27b381c73c51f956cd4bde5dcd886720f57d1f718c9a2399"
   },
   {
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
-   "sha256": "90a1acea08c80c9d30ac73f5a9ed4d1ed37b93abf66c64a2e24dcf9d7d6a0559"
+   "sha256": "90cd46af527e397d27b381c73c51f956cd4bde5dcd886720f57d1f718c9a2399"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",

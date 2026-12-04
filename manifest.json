@@ -1,6 +1,6 @@
 {
- "version": 39,
- "notes": "Ending: card ~1.5 s after he stands; knee sounds synced",
+ "version": 40,
+ "notes": "Ending: card and knee sounds follow the animation frames",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -105,12 +105,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "225bb84febe40d148073c3af39016a22156fff970cd7b65e7fe91122e5c0109b"
+   "sha256": "2fa810f0b1b693b182d1f9ef8ad3f978ca8db7cf8b5a2c2d2a00a4f859c432a6"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "225bb84febe40d148073c3af39016a22156fff970cd7b65e7fe91122e5c0109b"
+   "sha256": "2fa810f0b1b693b182d1f9ef8ad3f978ca8db7cf8b5a2c2d2a00a4f859c432a6"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",

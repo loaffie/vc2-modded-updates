@@ -1,6 +1,6 @@
 {
- "version": 22,
- "notes": "Ending: uses the game's own cutscene animations (no more twisting).",
+ "version": 23,
+ "notes": "Ending: he startles, slumps, gets knocked down in the blackout, then gets up and runs.",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -55,12 +55,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "378653f9d74c84b45488568386f2ecc8528629e285ec07c60c9a3678a62e39be"
+   "sha256": "5f1a0d0c9e4808e4f2952f20f018f7bff23af9cf8e9ed6d76b2bd07b116aff99"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "378653f9d74c84b45488568386f2ecc8528629e285ec07c60c9a3678a62e39be"
+   "sha256": "5f1a0d0c9e4808e4f2952f20f018f7bff23af9cf8e9ed6d76b2bd07b116aff99"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",

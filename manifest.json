@@ -1,6 +1,6 @@
 {
- "version": 33,
- "notes": "Ending: readable despair kneel, staged resolve rise",
+ "version": 34,
+ "notes": "Ending: no more hip stretch in the turn, kneeling feet tucked properly",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -55,52 +55,52 @@
   {
    "path": "gamedata/animations/cs_end_defiant.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_defiant.bytes",
-   "sha256": "2c80c0bdaa47626b7f5316e0edd6903e04623ce9b1ddec8c3434cedb2957e7b8"
+   "sha256": "96bf8c4db2baa06b9d069ff19fcd6b56816c4ae6cd605164550d1ae73f02a7ab"
   },
   {
    "path": "gamedata/animations/cs_end_defiant_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_defiant_idle.bytes",
-   "sha256": "ece5c76926bed99e329793d26e582f9491d3e76d4637d39ee2898f8494577f08"
+   "sha256": "cf0a0f32b6e03c1ba8f12ac41e7c3d78c7c29666ed1ff439fdec2b944647c6a4"
   },
   {
    "path": "gamedata/animations/cs_end_despair.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_despair.bytes",
-   "sha256": "19794481e3a8263d195cc2cbcb25d6555f71b3395fdf93210cc81844f66496ff"
+   "sha256": "7c3ca769e250a532f3ff67e80d3bd0bdc36d17a3475094577ec7d559ef32fa8c"
   },
   {
    "path": "gamedata/animations/cs_end_despair_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_despair_idle.bytes",
-   "sha256": "ec8790eaef83f3a59df6f1106bab827846cd4c60b55f7a45a8d45b465725239d"
+   "sha256": "cc48842f24f84ee49e042fb295687576d6df3ee0305e25b96e3b4dbf6b7cf6e3"
   },
   {
    "path": "gamedata/animations/cs_end_lean.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_lean.bytes",
-   "sha256": "ca49c5a5a4489bb1976b60ba02df25d283f9afd547f81260a9ffd4a398f69ddd"
+   "sha256": "3f2bb8bc6932e813e5c090bae4c4a3fc747c986debe92d3808315fffc2db0142"
   },
   {
    "path": "gamedata/animations/cs_end_lean_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_lean_idle.bytes",
-   "sha256": "93d349fc8099c29650867d50ecad25ebc2b42402840bcbc56ceb051d0b6d8dd8"
+   "sha256": "9f87171d50d3e981218b2918fe92af341c394a817cbb7b60118350774541adb8"
   },
   {
    "path": "gamedata/animations/cs_end_recoil.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_recoil.bytes",
-   "sha256": "ad0dff872f8bfcecd32781c91f1d1966cb3f3b49cbe2bbfb96b0a54b4c41ab52"
+   "sha256": "a0ecae337365ccc9365e55295f52e75dc1a049281ff4470e70865b156e6b796e"
   },
   {
    "path": "gamedata/animations/cs_end_recoil_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_recoil_idle.bytes",
-   "sha256": "8e4eb6ad6863190521eafb583a8aca36c9a5f2efecec73122aed8fee549f9d71"
+   "sha256": "b30452aa0d79a943bdd53ac9ffd45ed571e906dba3e93031c7c2eef13b7a6fea"
   },
   {
    "path": "gamedata/animations/cs_end_rise.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_rise.bytes",
-   "sha256": "742b1657f98e3a2bb0e4e49b00f1eff8fba6c7897d5a30efaf3a7717d75d362c"
+   "sha256": "39ecedce6aa259ef774ea22f458135d1a9e33722d0698e25498ecc1aed3c67a3"
   },
   {
    "path": "gamedata/animations/cs_end_rise_idle.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_rise_idle.bytes",
-   "sha256": "79086a0a1e15268a729134ae3c70bd018638728326bbff15293291d396999f63"
+   "sha256": "91d5c2926952755758082652b24eea9e771800ca38fec90297c36c1921b6223b"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",

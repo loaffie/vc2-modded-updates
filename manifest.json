@@ -1,6 +1,6 @@
 {
- "version": 24,
- "notes": "Ending: drones replaced by a lockdown: strobing lights, lamp chase, ceiling hatch opens.",
+ "version": 25,
+ "notes": "Ending: fixed freeze in the dark, he no longer runs off, no screen flicker.",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -55,12 +55,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "40661488ffa6c2e860ec3a2aac417ab93f5f149916d6a23f028f940ce7196831"
+   "sha256": "144ab80cdaf8eb08209119f0b89aca563b26377c4c838d48782418240a2c04ff"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "40661488ffa6c2e860ec3a2aac417ab93f5f149916d6a23f028f940ce7196831"
+   "sha256": "144ab80cdaf8eb08209119f0b89aca563b26377c4c838d48782418240a2c04ff"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",

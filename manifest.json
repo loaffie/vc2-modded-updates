@@ -1,6 +1,6 @@
 {
- "version": 6,
- "notes": "Probe quests to check quest loading",
+ "version": 7,
+ "notes": "Surface Access starts on the floor screen",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -15,12 +15,12 @@
   {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
-   "sha256": "e334b959b944fbea83d666fe5d515786debe8f7be9602f9929d489b1c58a77bf"
+   "sha256": "088eb83aa4bd39a8ec25abfe46655af03572c61f6f87e3c0d8793af1efc8f5ae"
   },
   {
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
-   "sha256": "e334b959b944fbea83d666fe5d515786debe8f7be9602f9929d489b1c58a77bf"
+   "sha256": "088eb83aa4bd39a8ec25abfe46655af03572c61f6f87e3c0d8793af1efc8f5ae"
   }
  ],
  "test_files": []

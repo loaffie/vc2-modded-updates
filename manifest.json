@@ -1,6 +1,6 @@
 {
- "version": 35,
- "notes": "Ending: flat feet after standing up",
+ "version": 36,
+ "notes": "Ending: smooth get-up, no snaps",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -95,7 +95,7 @@
   {
    "path": "gamedata/animations/cs_end_rise.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_end_rise.bytes",
-   "sha256": "da86d7248c209970e3589e3e4e124a037e4de008f85bca88880fbc5fa5ec3952"
+   "sha256": "098398975512283acfd2f664fec0d6f63aca62982b2759eef8177c32ba96f9d9"
   },
   {
    "path": "gamedata/animations/cs_end_rise_idle.bytes",

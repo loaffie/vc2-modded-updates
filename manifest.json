@@ -1,16 +1,16 @@
 {
- "version": 15,
- "notes": "Ending on floor 40 (was 39); new ending scene and lines",
+ "version": 16,
+ "notes": "Floor 40 ending: new animations, drones, longer scene. Needs test32 APK.",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us",
-   "sha256": "0c1b79b044006183322e1eeb9c3e12054baec650c132be790e9539f794a4f920"
+   "sha256": "8cbaebcf2d248dacbe6bae99f4a6d22ac152580c8461c3c597f2dedf43d22978"
   },
   {
    "path": "gamedata/text/localization/lan_en_us.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
-   "sha256": "0c1b79b044006183322e1eeb9c3e12054baec650c132be790e9539f794a4f920"
+   "sha256": "8cbaebcf2d248dacbe6bae99f4a6d22ac152580c8461c3c597f2dedf43d22978"
   },
   {
    "path": "gamedata/generator_data/zone2/room_properties",
@@ -45,22 +45,72 @@
   {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
-   "sha256": "50a321179ad9ef256596656fa7e91b1f9beaf2c4c2daf763ea4eb2786274156b"
+   "sha256": "e7b62086698efac8bf3f3d36b885142f55d370653574b0aab3a8c75c5762f561"
   },
   {
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
-   "sha256": "50a321179ad9ef256596656fa7e91b1f9beaf2c4c2daf763ea4eb2786274156b"
+   "sha256": "e7b62086698efac8bf3f3d36b885142f55d370653574b0aab3a8c75c5762f561"
+  },
+  {
+   "path": "gamedata/animations/cs_surface_guardidle.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_guardidle.bytes",
+   "sha256": "35ab84b46cbb0e44cc66012d5ccf511800eaab61aeaa827bfa21e8eacb16d20c"
+  },
+  {
+   "path": "gamedata/animations/cs_surface_kneel.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_kneel.bytes",
+   "sha256": "0dfe3fcfb44e83336c91090a79e961f782bcea0ca00fdf1c8703ac25776cb05d"
+  },
+  {
+   "path": "gamedata/animations/cs_surface_kneelidle.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_kneelidle.bytes",
+   "sha256": "f98e662e034fe69da6f6c51b89cc444513c3a22ed6e14403f7508904230f9d10"
+  },
+  {
+   "path": "gamedata/animations/cs_surface_recoil.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_recoil.bytes",
+   "sha256": "11523d173b81e674fd24afb9585a3c6aa9c1352acfc72fb7a2e0b1e795a5cb6a"
+  },
+  {
+   "path": "gamedata/animations/cs_surface_rise.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_rise.bytes",
+   "sha256": "c8075a6f0cabd46b06380a0babbfbb9f273df58c32b820bab0f44915599c9855"
+  },
+  {
+   "path": "gamedata/animations/cs_surface_riseidle.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_riseidle.bytes",
+   "sha256": "7ea0f2588894433c1f069d8e6e3dbeaed4c994876995d599bbf0befb44264d67"
+  },
+  {
+   "path": "gamedata/animations/cs_surface_touch.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_touch.bytes",
+   "sha256": "cc3d30a81042d0b855f4baec9e83571ddba2bce6de92375b393754fdfe378e64"
+  },
+  {
+   "path": "gamedata/animations/cs_surface_touchidle.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_surface_touchidle.bytes",
+   "sha256": "d013f2cbbe10d8a68caa96d77d29b592a00bb51b8a8c3a0341a92156c3ed35b8"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "1d0a1b30e0db31a1911c6b431c798a53675db3f2fcbbe376e2574d5604afa947"
+   "sha256": "0272bb3d29a7d45180894fe6d5237df8ad6951811d4d8ac21724ff009c22e210"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "1d0a1b30e0db31a1911c6b431c798a53675db3f2fcbbe376e2574d5604afa947"
+   "sha256": "0272bb3d29a7d45180894fe6d5237df8ad6951811d4d8ac21724ff009c22e210"
+  },
+  {
+   "path": "gamedata/run_data/libraries/moves_new",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new",
+   "sha256": "2ae9b5ffac46083815e48f18b2dbd0aefd43201b4f9602f567211709cec6504f"
+  },
+  {
+   "path": "gamedata/run_data/libraries/moves_new.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
+   "sha256": "2ae9b5ffac46083815e48f18b2dbd0aefd43201b4f9602f567211709cec6504f"
   }
  ],
  "test_files": []

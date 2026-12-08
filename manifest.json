@@ -1,6 +1,6 @@
 {
- "version": 40,
- "notes": "Ending: card and knee sounds follow the animation frames",
+ "version": 41,
+ "notes": "Code update: 5 s faster start, no pause when leaving a floor",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -123,5 +123,35 @@
    "sha256": "6473a777c098a6dac0338a7af21a7bbdd332a3c7c19c48dc07e87f4ba0dc3cb3"
   }
  ],
- "test_files": []
+ "test_files": [],
+ "native": [
+  {
+   "path": "aa211f65f3153f78/libvc2.so",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/aa211f65f3153f78/libvc2.so",
+   "sha256": "4a181bf73e05f9b813f08f85582d2c380592cf366533dee4ab0441c07a8a5511",
+   "build": "aa211f65f3153f78",
+   "name": "libvc2.so"
+  },
+  {
+   "path": "aa211f65f3153f78/patches.bin",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/aa211f65f3153f78/patches.bin",
+   "sha256": "2f14dcf85747029f9cc413bfca5e3152b8b3cb0c38df28d5dd4d208d40d03fbf",
+   "build": "aa211f65f3153f78",
+   "name": "patches.bin"
+  },
+  {
+   "path": "7f0047564cca231a/libvc2.so",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/7f0047564cca231a/libvc2.so",
+   "sha256": "4a181bf73e05f9b813f08f85582d2c380592cf366533dee4ab0441c07a8a5511",
+   "build": "7f0047564cca231a",
+   "name": "libvc2.so"
+  },
+  {
+   "path": "7f0047564cca231a/patches.bin",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/7f0047564cca231a/patches.bin",
+   "sha256": "1a00af311fe9598a89010509c7ef2c743bea66a445ea5ccca95eb2f16cd39229",
+   "build": "7f0047564cca231a",
+   "name": "patches.bin"
+  }
+ ]
 }

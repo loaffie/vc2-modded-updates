@@ -1,6 +1,6 @@
 {
- "version": 42,
- "notes": "Floor 35: Chapter 3 Motherfactory ending room, cutscene, lines and title card",
+ "version": 43,
+ "notes": "Floor 35: teleport spawn point so a late teleport no longer leaves the runner stuck",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -135,12 +135,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "d972641ed748085c8665e713b235de27b7fcd06457e339ee506227fae4e9dd0c"
+   "sha256": "d5075fd43ef3f412293be95591959534a883868551428b4a6705168b1a4b2e82"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "d972641ed748085c8665e713b235de27b7fcd06457e339ee506227fae4e9dd0c"
+   "sha256": "d5075fd43ef3f412293be95591959534a883868551428b4a6705168b1a4b2e82"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",

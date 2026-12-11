@@ -1,6 +1,6 @@
 {
- "version": 45,
- "notes": "Floor 35: room art visible (layer fix), dark corridor, 16 clean SFX, floor now ends after the Chapter 3 card",
+ "version": 46,
+ "notes": "Test mode only: proof of our own room art (sign in the Floor 35 corridor), needs test70",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -153,7 +153,23 @@
    "sha256": "101783277adc2deadc834bb4cce41761186aeeb665c6328665e727d820e287e7"
   }
  ],
- "test_files": [],
+ "test_files": [
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
+   "sha256": "3ba92832ab9fb97c5e5262eddcb4016ed80c8cba8c69645ab7993a160e12ff69"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
+   "sha256": "3ba92832ab9fb97c5e5262eddcb4016ed80c8cba8c69645ab7993a160e12ff69"
+  },
+  {
+   "path": "vc2art/vc2.sign_mf35.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.sign_mf35.png",
+   "sha256": "d195b297434fc2a3b033a13e9de4eb80eda27450488b3794c7cf3953e9fe149d"
+  }
+ ],
  "native": [
   {
    "path": "aa211f65f3153f78/libvc2.so",

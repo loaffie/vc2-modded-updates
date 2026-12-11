@@ -1,6 +1,6 @@
 {
- "version": 43,
- "notes": "Floor 35: teleport spawn point so a late teleport no longer leaves the runner stuck",
+ "version": 44,
+ "notes": "Floor 35: cutscene starts where the animation expects (no more wall crash), hatch aligned, old quest pop-up removed",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -55,12 +55,12 @@
   {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
-   "sha256": "8842413a575c53994e93af9866f82089eea49fa7c4afdbd485b7bb0759e629ee"
+   "sha256": "94b1d34348d997bddd4274fa3b6b768d8ad9d29f00ad4d0015ee45425697bc04"
   },
   {
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
-   "sha256": "8842413a575c53994e93af9866f82089eea49fa7c4afdbd485b7bb0759e629ee"
+   "sha256": "94b1d34348d997bddd4274fa3b6b768d8ad9d29f00ad4d0015ee45425697bc04"
   },
   {
    "path": "gamedata/animations/cs_end_defiant.bytes",
@@ -135,12 +135,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "d5075fd43ef3f412293be95591959534a883868551428b4a6705168b1a4b2e82"
+   "sha256": "b8f50ea85b9fd565564aa47a1f8b9eec7806fef33a20721130938123b8b49c51"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "d5075fd43ef3f412293be95591959534a883868551428b4a6705168b1a4b2e82"
+   "sha256": "b8f50ea85b9fd565564aa47a1f8b9eec7806fef33a20721130938123b8b49c51"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",

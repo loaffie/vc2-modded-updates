@@ -1,6 +1,6 @@
 {
  "version": 49,
- "notes": "Floor 35: results screen appears after the Chapter 3 card instead of a black screen.",
+ "notes": "Floor 35: Chapter 2 ends with the Chapter 3 MotherFactory card and returns to the menu (no results screen, no zoom).",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -135,12 +135,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "67d676c71f17f851cc49323d6bfa563248c33927bfda5dffa27f0e87aeaa5665"
+   "sha256": "94266e1ad38182dd545e14751f2dee502a365e10ab5e8517d2563d6f6ceac3d8"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "67d676c71f17f851cc49323d6bfa563248c33927bfda5dffa27f0e87aeaa5665"
+   "sha256": "94266e1ad38182dd545e14751f2dee502a365e10ab5e8517d2563d6f6ceac3d8"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",
@@ -212,12 +212,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "591c2734e2c031f37ad0bc55ee87cfed46dfc5e35bb92b77cc9fd488dc60e3dd"
+   "sha256": "85d2b7bf1437ef1c258231cba997859d9aa523bad10b33e6d8b4c13cbc33c070"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "591c2734e2c031f37ad0bc55ee87cfed46dfc5e35bb92b77cc9fd488dc60e3dd"
+   "sha256": "85d2b7bf1437ef1c258231cba997859d9aa523bad10b33e6d8b4c13cbc33c070"
   },
   {
    "path": "vc2art/vc2.gem_alarm_glow.png",

@@ -1,6 +1,6 @@
 {
- "version": 47,
- "notes": "Test mode: Gemini's Floor 35 room in its own art with new cutscene sounds (needs test70+). Everyone: no black band at the Floor 35 room entrance.",
+ "version": 48,
+ "notes": "Floor 35 cutscene: glass break, hatch, sounds and Chapter 3 title back in sync; glass fades in (test mode).",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -135,12 +135,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "242105fca0da967e7de257502d61376c747567f0b43822992162210798e18db1"
+   "sha256": "b059eaa821e4fa87a9d4f8767544e8d500c2dc28ed78f82b0620e0dd369ede2a"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "242105fca0da967e7de257502d61376c747567f0b43822992162210798e18db1"
+   "sha256": "b059eaa821e4fa87a9d4f8767544e8d500c2dc28ed78f82b0620e0dd369ede2a"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",
@@ -212,12 +212,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "db483b34ace41655dd1a351991ba8f5021fb3594d10e5f2b5537521df573f9f1"
+   "sha256": "ecd92cfbe4b5e8977430870bc41965bcc5d007ddff3f05e5624714387db20767"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "db483b34ace41655dd1a351991ba8f5021fb3594d10e5f2b5537521df573f9f1"
+   "sha256": "ecd92cfbe4b5e8977430870bc41965bcc5d007ddff3f05e5624714387db20767"
   },
   {
    "path": "vc2art/vc2.gem_alarm_glow.png",

@@ -11,6 +11,9 @@ Chapters:
   Chapter2:
     Description: "Maintenance Area"
     Title: "Chapter 2"
+  Chapter3:
+    Description: "MotherFactory"
+    Title: "Chapter 3"
   Coming: "Coming soon!"
 Coupons:
   CardsBoost:
@@ -2048,6 +2051,12 @@ Quests:
     StartMessage: "Scan complete. Your DNA is clean. There was never any mutation. Reach floor 35. I will show you the way out."
     StartDialogTitle: "New Assignment: Surface Access"
     VisualName: "Surface Access"
+    F35_1: "Load the agent, Subject 01. 4,812 of you, and you're the first to reach this room. Step inside."
+    F35_2: "Wait. This isn't a cleaning cycle. It's a full neural wipe. I didn't write this."
+    F35_3: "Nor did I."
+    F35_4: "Break the glass. Now."
+    F35_5: "Subject 01, do not enter that hatch."
+    F35_6: "I repeat, do not enter that ha-"
     E1: "Uplink found. One button and this whole place opens up."
     E2: "Wait. This isn't a door control."
     E3: "It's a camera feed. That angle... that's this room. That's you."

@@ -1,26 +1,36 @@
 {
- "version": 41,
- "notes": "Code update: 5 s faster start, no pause when leaving a floor",
+ "version": 42,
+ "notes": "Floor 35: Chapter 3 Motherfactory ending room, cutscene, lines and title card",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us",
-   "sha256": "8cbaebcf2d248dacbe6bae99f4a6d22ac152580c8461c3c597f2dedf43d22978"
+   "sha256": "98dd4dd7e2f51750f79efb9b07fe211dd441931b8150445823f89df143af9edb"
   },
   {
    "path": "gamedata/text/localization/lan_en_us.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
-   "sha256": "8cbaebcf2d248dacbe6bae99f4a6d22ac152580c8461c3c597f2dedf43d22978"
+   "sha256": "98dd4dd7e2f51750f79efb9b07fe211dd441931b8150445823f89df143af9edb"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/pre_process",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/pre_process",
+   "sha256": "faa7a30cef016c02590ee3b5e9a82a3cbf50b44f12d300f275b48114e58b87c0"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/pre_process.yaml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/pre_process.yaml",
+   "sha256": "faa7a30cef016c02590ee3b5e9a82a3cbf50b44f12d300f275b48114e58b87c0"
   },
   {
    "path": "gamedata/generator_data/zone2/room_properties",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties",
-   "sha256": "b36701adaac0a2f160673175d053283ee1f6fa8830de224accc89031e65c7e33"
+   "sha256": "f7306a7fb83bac601b57bd37105e1b83987ffa87d4c2b6639439d780bc491151"
   },
   {
    "path": "gamedata/generator_data/zone2/room_properties.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties.xml",
-   "sha256": "b36701adaac0a2f160673175d053283ee1f6fa8830de224accc89031e65c7e33"
+   "sha256": "f7306a7fb83bac601b57bd37105e1b83987ffa87d4c2b6639439d780bc491151"
   },
   {
    "path": "gamedata/generator_data/zone2/zone_balance",
@@ -35,22 +45,22 @@
   {
    "path": "gamedata/generator_data/default/generator",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator",
-   "sha256": "ab800d587acfe7d7bb576d6569c1e17468667071e1b89536d3ab3ff0146734b9"
+   "sha256": "ab873c066133b946ada9661295b0718c83df32d20cf546706653af4be0217dc6"
   },
   {
    "path": "gamedata/generator_data/default/generator.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator.yaml",
-   "sha256": "ab800d587acfe7d7bb576d6569c1e17468667071e1b89536d3ab3ff0146734b9"
+   "sha256": "ab873c066133b946ada9661295b0718c83df32d20cf546706653af4be0217dc6"
   },
   {
    "path": "gamedata/generator_data/default/quests",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
-   "sha256": "e7b62086698efac8bf3f3d36b885142f55d370653574b0aab3a8c75c5762f561"
+   "sha256": "8842413a575c53994e93af9866f82089eea49fa7c4afdbd485b7bb0759e629ee"
   },
   {
    "path": "gamedata/generator_data/default/quests.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
-   "sha256": "e7b62086698efac8bf3f3d36b885142f55d370653574b0aab3a8c75c5762f561"
+   "sha256": "8842413a575c53994e93af9866f82089eea49fa7c4afdbd485b7bb0759e629ee"
   },
   {
    "path": "gamedata/animations/cs_end_defiant.bytes",
@@ -103,6 +113,16 @@
    "sha256": "9198651299c81f1ab17e4418c02509c102771cbcf5224f37fbf5359d280dc0e5"
   },
   {
+   "path": "gamedata/animations/cs_f35_ending.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_f35_ending.bytes",
+   "sha256": "5dc8ae9d9a0e93e87a65c288223a2c4c4ee2cb22ed6736454578d184f30ed413"
+  },
+  {
+   "path": "gamedata/animations/cs_f35_hold.bytes",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_f35_hold.bytes",
+   "sha256": "af85b6b5dd119e4c95caa5da556449f03c7f0de53d629238b1496f1c9102ae1e"
+  },
+  {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
    "sha256": "2fa810f0b1b693b182d1f9ef8ad3f978ca8db7cf8b5a2c2d2a00a4f859c432a6"
@@ -113,14 +133,24 @@
    "sha256": "2fa810f0b1b693b182d1f9ef8ad3f978ca8db7cf8b5a2c2d2a00a4f859c432a6"
   },
   {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
+   "sha256": "d972641ed748085c8665e713b235de27b7fcd06457e339ee506227fae4e9dd0c"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
+   "sha256": "d972641ed748085c8665e713b235de27b7fcd06457e339ee506227fae4e9dd0c"
+  },
+  {
    "path": "gamedata/run_data/libraries/moves_new",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new",
-   "sha256": "6473a777c098a6dac0338a7af21a7bbdd332a3c7c19c48dc07e87f4ba0dc3cb3"
+   "sha256": "101783277adc2deadc834bb4cce41761186aeeb665c6328665e727d820e287e7"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
-   "sha256": "6473a777c098a6dac0338a7af21a7bbdd332a3c7c19c48dc07e87f4ba0dc3cb3"
+   "sha256": "101783277adc2deadc834bb4cce41761186aeeb665c6328665e727d820e287e7"
   }
  ],
  "test_files": [],

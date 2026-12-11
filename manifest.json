@@ -1,6 +1,6 @@
 {
- "version": 44,
- "notes": "Floor 35: cutscene starts where the animation expects (no more wall crash), hatch aligned, old quest pop-up removed",
+ "version": 45,
+ "notes": "Floor 35: room art visible (layer fix), dark corridor, 16 clean SFX, floor now ends after the Chapter 3 card",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -135,12 +135,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "b8f50ea85b9fd565564aa47a1f8b9eec7806fef33a20721130938123b8b49c51"
+   "sha256": "9b07f551ea28843e71af5f5b56227182691aa00cba7a3b7444edd321788dcfad"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "b8f50ea85b9fd565564aa47a1f8b9eec7806fef33a20721130938123b8b49c51"
+   "sha256": "9b07f551ea28843e71af5f5b56227182691aa00cba7a3b7444edd321788dcfad"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",

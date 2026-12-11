@@ -1,6 +1,6 @@
 {
  "version": 47,
- "notes": "Test mode: Gemini's Floor 35 room in its own art (needs test70+). Everyone: no black band at the Floor 35 room entrance.",
+ "notes": "Test mode: Gemini's Floor 35 room in its own art with new cutscene sounds (needs test70+). Everyone: no black band at the Floor 35 room entrance.",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -155,14 +155,69 @@
  ],
  "test_files": [
   {
+   "path": "gamedata/sounds/sounds",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/sounds/sounds",
+   "sha256": "577d238a98095f5715e4eeaebe702e101d1cea9ae20965a3c92b59a120702a65"
+  },
+  {
+   "path": "gamedata/sounds/sounds.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/sounds/sounds.xml",
+   "sha256": "577d238a98095f5715e4eeaebe702e101d1cea9ae20965a3c92b59a120702a65"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_alarm.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_alarm.wav",
+   "sha256": "f5564a72c47d1f9665caa6bf964dc46a77ac68d94a25b8faef440deb691bb83b"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_console_on.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_console_on.wav",
+   "sha256": "a5d4e0244a78fe35104b5c06c4d65128d17c773ac2a28ba22f84b0197e42eb53"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_crack.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_crack.wav",
+   "sha256": "9940994b5320aa496fd17f8de0f686ab65d4435bde3fc4e33e078afe64cfa2f5"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_knock.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_knock.wav",
+   "sha256": "2038d8f4569cd536eb4568da50711e1a30d1d89b4dad9a3d2b5a68f4592cbdfb"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_seal.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_seal.wav",
+   "sha256": "0474931a769c0c23fc3c6aa07606c3ae8d0c81b4b150407bf9cc9cbb82389f73"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_shatter.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_shatter.wav",
+   "sha256": "9f6439c498b8bf0080c12dd2545f7eb8447ecd9a9dd1899e481715e605cbf8db"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_hatch_open.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_hatch_open.wav",
+   "sha256": "90a13393ef58597e1eb79ff6c122a1154e3f31788d1dec5a4a1398f3900855d7"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_latch_fail.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_latch_fail.wav",
+   "sha256": "b6e1f3369d1009ccee04711eb199930429b8507613ef432aaf975a8b79710a63"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_scan.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_scan.wav",
+   "sha256": "a81bcafbb6b8f72c3365710c54b669b44f1b31bd650551c5c53ebc8c34ba89f7"
+  },
+  {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "77bbdfe2d75dfa77d9172eb6b0c895246a9a962ddfdb0e0c7abeb8f044b4d1c4"
+   "sha256": "db483b34ace41655dd1a351991ba8f5021fb3594d10e5f2b5537521df573f9f1"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "77bbdfe2d75dfa77d9172eb6b0c895246a9a962ddfdb0e0c7abeb8f044b4d1c4"
+   "sha256": "db483b34ace41655dd1a351991ba8f5021fb3594d10e5f2b5537521df573f9f1"
   },
   {
    "path": "vc2art/vc2.gem_alarm_glow.png",

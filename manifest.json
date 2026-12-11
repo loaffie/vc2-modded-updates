@@ -1,6 +1,6 @@
 {
  "version": 48,
- "notes": "Floor 35 cutscene: glass break, hatch, sounds and Chapter 3 title back in sync; glass fades in (test mode).",
+ "notes": "Floor 35 cutscene: glass break, hatch, sounds and Chapter 3 title back in sync; runner lines up with the chamber and hatch; glass in front of him and fades in (test mode).",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -135,12 +135,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "b059eaa821e4fa87a9d4f8767544e8d500c2dc28ed78f82b0620e0dd369ede2a"
+   "sha256": "a06aaf29b46367949a967019abf0fccd7a728563b9dcbd3bf2f40d24165f81ea"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "b059eaa821e4fa87a9d4f8767544e8d500c2dc28ed78f82b0620e0dd369ede2a"
+   "sha256": "a06aaf29b46367949a967019abf0fccd7a728563b9dcbd3bf2f40d24165f81ea"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",
@@ -212,12 +212,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "ecd92cfbe4b5e8977430870bc41965bcc5d007ddff3f05e5624714387db20767"
+   "sha256": "246fc1b11a2e6f99a60700aadef0fb72ab0ff52e3fcfc53e2d49c769fc1811a5"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "ecd92cfbe4b5e8977430870bc41965bcc5d007ddff3f05e5624714387db20767"
+   "sha256": "246fc1b11a2e6f99a60700aadef0fb72ab0ff52e3fcfc53e2d49c769fc1811a5"
   },
   {
    "path": "vc2art/vc2.gem_alarm_glow.png",

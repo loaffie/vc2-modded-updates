@@ -1,6 +1,6 @@
 {
- "version": 50,
- "notes": "Floor 35 ending: smoother runner animation, one-sided glass break, sign boot-up, living room props",
+ "version": 51,
+ "notes": "Floor 35 ending: centred runner, steady camera, glass shards, hatch jump and tuck fixes",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -115,12 +115,12 @@
   {
    "path": "gamedata/animations/cs_f35_ending.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_f35_ending.bytes",
-   "sha256": "98ec31edd6c4e47992afa24d2470bc4ea91f23a778843df31b513e5b5e379c9b"
+   "sha256": "6bc928aeb84ac68859cca9851b4f61ab0fa9de1ca1d91d7f850ec29413e0566c"
   },
   {
    "path": "gamedata/animations/cs_f35_hold.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_f35_hold.bytes",
-   "sha256": "76ed2ed676a318f0d278aa2a385b843a1ec360091a75a14ed971fe7664cb74ba"
+   "sha256": "5db23d783fdb0c5b6cf066d12b6726ef1d52e8bc59ad85ff55d0dde3eae20713"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
@@ -135,12 +135,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "4f80456961326e8e1fcdd18a6294d246f9dfedfe21833f4b0662ed823421a85c"
+   "sha256": "87fa851d1c92723879f42eb832fdb055abea7ec4d525ae49bd79665dc1c82be8"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "4f80456961326e8e1fcdd18a6294d246f9dfedfe21833f4b0662ed823421a85c"
+   "sha256": "87fa851d1c92723879f42eb832fdb055abea7ec4d525ae49bd79665dc1c82be8"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",
@@ -212,12 +212,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "90bf9a2b58e8489f55686abe74ff23aa5c24cd722e4f37605c6244d8fd8c7d83"
+   "sha256": "efb00d9b3c873e5c6b1fe811eca7c6662de937531cdd57de4cd435b04181a5d8"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "90bf9a2b58e8489f55686abe74ff23aa5c24cd722e4f37605c6244d8fd8c7d83"
+   "sha256": "efb00d9b3c873e5c6b1fe811eca7c6662de937531cdd57de4cd435b04181a5d8"
   },
   {
    "path": "vc2art/vc2.gem_alarm_glow.png",
@@ -327,12 +327,12 @@
   {
    "path": "vc2art/vc2.gem_hatch_box.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_hatch_box.png",
-   "sha256": "1e9143e36dcfe373cf748119b393a060fea8a114c84f069b3429704b200cadfb"
+   "sha256": "a0174b855a385cf00f016f9745588bb286903af43bc593425d96adb1f2ba45dc"
   },
   {
    "path": "vc2art/vc2.gem_hatch_lid.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_hatch_lid.png",
-   "sha256": "dc547c4e88fe1f48342f6bfee02707b6cfb537bcefc4bebe1829ea12e0314225"
+   "sha256": "8a6fa89deebd53ff65c4467afa27d55a9819c1937e5234058f3af03cfb313c26"
   },
   {
    "path": "vc2art/vc2.gem_hazard_strip.png",
@@ -342,7 +342,7 @@
   {
    "path": "vc2art/vc2.gem_hole_dark.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_hole_dark.png",
-   "sha256": "457402c3fb04245fd481413169bbf1020e6e1821f5c5edd632a77e2c485bc7eb"
+   "sha256": "43059f88cc39f3548f5a4ff261cb7c8b18fb88d4fea15ebcd87aea0a6c993f01"
   },
   {
    "path": "vc2art/vc2.gem_impact_flash.png",

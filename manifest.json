@@ -1,6 +1,6 @@
 {
- "version": 49,
- "notes": "Floor 35: Chapter 2 ends with the Chapter 3 MotherFactory card and returns to the menu (no results screen, no zoom).",
+ "version": 50,
+ "notes": "Floor 35 ending: smoother runner animation, one-sided glass break, sign boot-up, living room props",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -115,12 +115,12 @@
   {
    "path": "gamedata/animations/cs_f35_ending.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_f35_ending.bytes",
-   "sha256": "5dc8ae9d9a0e93e87a65c288223a2c4c4ee2cb22ed6736454578d184f30ed413"
+   "sha256": "98ec31edd6c4e47992afa24d2470bc4ea91f23a778843df31b513e5b5e379c9b"
   },
   {
    "path": "gamedata/animations/cs_f35_hold.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_f35_hold.bytes",
-   "sha256": "af85b6b5dd119e4c95caa5da556449f03c7f0de53d629238b1496f1c9102ae1e"
+   "sha256": "76ed2ed676a318f0d278aa2a385b843a1ec360091a75a14ed971fe7664cb74ba"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
@@ -135,22 +135,22 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "94266e1ad38182dd545e14751f2dee502a365e10ab5e8517d2563d6f6ceac3d8"
+   "sha256": "4f80456961326e8e1fcdd18a6294d246f9dfedfe21833f4b0662ed823421a85c"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "94266e1ad38182dd545e14751f2dee502a365e10ab5e8517d2563d6f6ceac3d8"
+   "sha256": "4f80456961326e8e1fcdd18a6294d246f9dfedfe21833f4b0662ed823421a85c"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new",
-   "sha256": "101783277adc2deadc834bb4cce41761186aeeb665c6328665e727d820e287e7"
+   "sha256": "a9dbbe44ff830f19e7bd93c7ddcc00b7f0a3a038cbfefdecef9004d7a7581ad3"
   },
   {
    "path": "gamedata/run_data/libraries/moves_new.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
-   "sha256": "101783277adc2deadc834bb4cce41761186aeeb665c6328665e727d820e287e7"
+   "sha256": "a9dbbe44ff830f19e7bd93c7ddcc00b7f0a3a038cbfefdecef9004d7a7581ad3"
   }
  ],
  "test_files": [
@@ -212,12 +212,12 @@
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "85d2b7bf1437ef1c258231cba997859d9aa523bad10b33e6d8b4c13cbc33c070"
+   "sha256": "90bf9a2b58e8489f55686abe74ff23aa5c24cd722e4f37605c6244d8fd8c7d83"
   },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "85d2b7bf1437ef1c258231cba997859d9aa523bad10b33e6d8b4c13cbc33c070"
+   "sha256": "90bf9a2b58e8489f55686abe74ff23aa5c24cd722e4f37605c6244d8fd8c7d83"
   },
   {
    "path": "vc2art/vc2.gem_alarm_glow.png",
@@ -245,6 +245,16 @@
    "sha256": "5341c5a634d94a146e203091528c8d8afa13cea07b557f875565d93f78b08b0a"
   },
   {
+   "path": "vc2art/vc2.gem_chamber_glass_left.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_chamber_glass_left.png",
+   "sha256": "83077dc54d8cf487714e58788d852c60f7f9f5af46a1b6e21f14485a41d2a749"
+  },
+  {
+   "path": "vc2art/vc2.gem_chamber_glass_right.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_chamber_glass_right.png",
+   "sha256": "52f9befe53cfa0f8cce82782a6925554a2f9171742413bf47616d746ae67d4eb"
+  },
+  {
    "path": "vc2art/vc2.gem_chamber_plinth.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_chamber_plinth.png",
    "sha256": "5d5139bdee59b9e82421e633f32e5d75d8cc5a2383b83150e21b91c58b1dbafe"
@@ -258,6 +268,11 @@
    "path": "vc2art/vc2.gem_corner_45.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_corner_45.png",
    "sha256": "1fa8d7f7f68d264af57f71788348d464029517ff1078a073189588e54a3f17a9"
+  },
+  {
+   "path": "vc2art/vc2.gem_dust_puff.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_dust_puff.png",
+   "sha256": "fffd51dcc896b06cb32322286f5440e001417017aa51b951e9b5b58ae23f57df"
   },
   {
    "path": "vc2art/vc2.gem_entrance_frame.png",
@@ -275,14 +290,34 @@
    "sha256": "9c454ce88aea902e1eba2104a991e28a2b0b8ad3379e7237c18ee14d8b3a1eb7"
   },
   {
+   "path": "vc2art/vc2.gem_gauge_needle.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_gauge_needle.png",
+   "sha256": "a82fa1e95213e6d2d7cc46a09779f0804b974f29455d741f7494c843d47fe5ed"
+  },
+  {
    "path": "vc2art/vc2.gem_glass_broken_frame.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_glass_broken_frame.png",
    "sha256": "fbc38e66b49ca83d70b476f18feb52709e7278d337dbd41637d6cb0487b2b604"
   },
   {
+   "path": "vc2art/vc2.gem_glass_broken_right.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_glass_broken_right.png",
+   "sha256": "abff5727962cdc3187c8c5aae6fe6f9068da6bf2c4e015f81db5df7706a2fdd4"
+  },
+  {
    "path": "vc2art/vc2.gem_glass_crack.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_glass_crack.png",
    "sha256": "bfa4ddc4d86e5f99f800fdff752599c5ec3e86464d1ffaf85a5683f52a73edfd"
+  },
+  {
+   "path": "vc2art/vc2.gem_glass_crack_1.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_glass_crack_1.png",
+   "sha256": "95468036fb188629720f3e41383cfa7bfe31ab62301fa9b9a7b09689a09f3753"
+  },
+  {
+   "path": "vc2art/vc2.gem_glass_crack_2.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_glass_crack_2.png",
+   "sha256": "eb90540c104d4920d701e433d88b8acaa99994d3100911ff2d39c285dc19a542"
   },
   {
    "path": "vc2art/vc2.gem_hall_portal.png",
@@ -310,6 +345,11 @@
    "sha256": "457402c3fb04245fd481413169bbf1020e6e1821f5c5edd632a77e2c485bc7eb"
   },
   {
+   "path": "vc2art/vc2.gem_impact_flash.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_impact_flash.png",
+   "sha256": "7f1235f94ecbdaed17032426d13022a2264568bb2ad234b463f97032021d3a75"
+  },
+  {
    "path": "vc2art/vc2.gem_lamp_fixture.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_lamp_fixture.png",
    "sha256": "a5e93e8848d2fe8d47d7b651b8e0a5947c35600c2ec13f647f15632b99815828"
@@ -335,24 +375,74 @@
    "sha256": "0433c933a21f82e81a586443f1b7d4b13a082112fc87c0d8233be0917b702032"
   },
   {
+   "path": "vc2art/vc2.gem_scr_glitch.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_glitch.png",
+   "sha256": "ddcecc67b415dc9c00d5eb5962bcafcc397042bfcea5993c6b34d97787e662c3"
+  },
+  {
    "path": "vc2art/vc2.gem_scr_idle.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_idle.png",
-   "sha256": "2f0e4fb1db82ae988405a37502e873fbe794147dc870d5aaa4b5d2219ffb0b8a"
+   "sha256": "4d5e8d75d1198799b604d9a29869ba0d25413ac6f8825dcfce5143fa0b05f6c6"
+  },
+  {
+   "path": "vc2art/vc2.gem_scr_idle_0.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_idle_0.png",
+   "sha256": "4d5e8d75d1198799b604d9a29869ba0d25413ac6f8825dcfce5143fa0b05f6c6"
+  },
+  {
+   "path": "vc2art/vc2.gem_scr_idle_1.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_idle_1.png",
+   "sha256": "3bc660459714a948463ff15188a5ccf265898919755b383dc1f15fa77561b7d8"
+  },
+  {
+   "path": "vc2art/vc2.gem_scr_idle_2.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_idle_2.png",
+   "sha256": "57d679f5bf5f516bf5de24a888fca70cdf46a019dc6e10e4ba52ba4d6ba59d51"
+  },
+  {
+   "path": "vc2art/vc2.gem_scr_idle_3.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_idle_3.png",
+   "sha256": "1cdaa614f57ae2a9dd629d78cc416fb4b351106580d0af7555a9ea3c57efe9c8"
   },
   {
    "path": "vc2art/vc2.gem_scr_override.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_override.png",
-   "sha256": "6fbd6586b8e4e80060661d88f039c626f383e16feafeb16bc4230ccb05bf7822"
+   "sha256": "fbb16296e7bf09e617857e435961fae22d0b674fe4855ecf94d8ecd2bfbb5bfc"
+  },
+  {
+   "path": "vc2art/vc2.gem_scr_prog.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_prog.png",
+   "sha256": "6f2b4f8a8cdb3d82ba8bb0fe551826072ede04767dff6af2e2a8ee189cb67285"
   },
   {
    "path": "vc2art/vc2.gem_scr_scan.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_scan.png",
-   "sha256": "9ece79e7b457e787e5a09b4fa5fcfd54ce7ed97a69ff22a329da44d8dd987c2d"
+   "sha256": "60e68aaed74f726ead2310f38261e4f54f6186612ac57b4fcaa08b7476d4dced"
+  },
+  {
+   "path": "vc2art/vc2.gem_scr_scan_0.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_scan_0.png",
+   "sha256": "60e68aaed74f726ead2310f38261e4f54f6186612ac57b4fcaa08b7476d4dced"
+  },
+  {
+   "path": "vc2art/vc2.gem_scr_scan_1.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_scan_1.png",
+   "sha256": "83ff24f6860c52a793de8cf4d0c95c6fc0a38dc6c0151c364758159037d85af9"
+  },
+  {
+   "path": "vc2art/vc2.gem_scr_scan_2.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_scan_2.png",
+   "sha256": "0f37a171b4cb14548b8e35117f03dca95bdd01d06821251b18e438067455d06b"
+  },
+  {
+   "path": "vc2art/vc2.gem_scr_scan_3.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_scan_3.png",
+   "sha256": "ec2429a6fd36cd1584602c3a6945a8272b93203d629d3234be346ad6c4f13cf0"
   },
   {
    "path": "vc2art/vc2.gem_scr_wipe.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_scr_wipe.png",
-   "sha256": "410d8f7175f35456729c72d909581f89e2af75172be34ca705548a77a42b1b83"
+   "sha256": "aae9c98794be11f69794e7c82abc2d6dbeb3424cabc38b22538fa34788d0d0d4"
   },
   {
    "path": "vc2art/vc2.gem_shade_v.png",
@@ -372,7 +462,37 @@
   {
    "path": "vc2art/vc2.gem_shard_c.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_shard_c.png",
-   "sha256": "3ad6eb21c739c2464444227f1b66395ec92dfaa00bc73ea17f842b45ed2d23d2"
+   "sha256": "1421ffab7d2fe36a1f5b55518cc8c767fdd8c328f45dec60d7501ba4b49974f0"
+  },
+  {
+   "path": "vc2art/vc2.gem_sign_frame.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_sign_frame.png",
+   "sha256": "012223a636a83a426f408c3726a681613b9d0029e382236d2f08dfa88bcb47e8"
+  },
+  {
+   "path": "vc2art/vc2.gem_sign_glow.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_sign_glow.png",
+   "sha256": "9ceb9f0c76c377d09b33f0e5c456ad2c853a0e91ec8a0c44c394a5fe9263d65d"
+  },
+  {
+   "path": "vc2art/vc2.gem_sign_icon.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_sign_icon.png",
+   "sha256": "cd068d47f01e136819656397b73a5afed9b90c54ab162db561f1addbc4a28a9f"
+  },
+  {
+   "path": "vc2art/vc2.gem_sign_scanbar.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_sign_scanbar.png",
+   "sha256": "7a046b8e413ebaf43151d6a9a0f969f5909bccaae83cf18a37d762825899cac5"
+  },
+  {
+   "path": "vc2art/vc2.gem_sign_sub.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_sign_sub.png",
+   "sha256": "ae5cf240a43169f9d7787a0ab0dd3bd3ba8f99f6225576ea9d8038b49c11bb36"
+  },
+  {
+   "path": "vc2art/vc2.gem_sign_title.png",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_sign_title.png",
+   "sha256": "664b74febb73af834a69ae07c222e9689e8f46d822f1beafde16839383e549b5"
   },
   {
    "path": "vc2art/vc2.gem_solid_fill.png",
@@ -412,7 +532,7 @@
   {
    "path": "vc2art/vc2.gem_wall_sign.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_wall_sign.png",
-   "sha256": "eae8e8dd41e8e32dcad5a7ae141312f11aed876ecd07442802499a3a5dfad449"
+   "sha256": "98abc5f98f8f63a9f64df2f5fce145d8788b38a5e83b32e99b8967cb042610c3"
   },
   {
    "path": "vc2art/vc2.gem_wall_vent.png",

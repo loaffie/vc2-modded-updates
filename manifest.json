@@ -1,16 +1,16 @@
 {
- "version": 54,
- "notes": "Clean UI v54: 0-kit preset fix, kit popup, refund",
+ "version": 55,
+ "notes": "Clean UI v55: Buy more popup text and tokens",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us",
-   "sha256": "98dd4dd7e2f51750f79efb9b07fe211dd441931b8150445823f89df143af9edb"
+   "sha256": "5b5c243267ca7844d8041084d22c34c6edd1de4c72376a66aa8990541ba7c06d"
   },
   {
    "path": "gamedata/text/localization/lan_en_us.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
-   "sha256": "98dd4dd7e2f51750f79efb9b07fe211dd441931b8150445823f89df143af9edb"
+   "sha256": "5b5c243267ca7844d8041084d22c34c6edd1de4c72376a66aa8990541ba7c06d"
   },
   {
    "path": "gamedata/generator_data/zone2/pre_process",
@@ -549,7 +549,7 @@
   {
    "path": "f7ab989078bf61e4/libvc2.so",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
-   "sha256": "b739bb242907c83e4ffe932b0106aa60bd37d124bacda5e1f2144263612254e7",
+   "sha256": "879536a526f6b0ff3f065b2c211f5ddfea2b9dd72c090b2e8c9166e8bbcf5db9",
    "build": "f7ab989078bf61e4",
    "name": "libvc2.so"
   },

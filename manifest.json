@@ -1,6 +1,6 @@
 {
- "version": 53,
- "notes": "Clean UI v53: soft-lock fixes, daily reward, token kit buy",
+ "version": 54,
+ "notes": "Clean UI v54: 0-kit preset fix, kit popup, refund",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -549,7 +549,7 @@
   {
    "path": "f7ab989078bf61e4/libvc2.so",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
-   "sha256": "124b7b58b8d7fa62e971d5108790e841f3b191ebb390a7d99574cd5637260d66",
+   "sha256": "b739bb242907c83e4ffe932b0106aa60bd37d124bacda5e1f2144263612254e7",
    "build": "f7ab989078bf61e4",
    "name": "libvc2.so"
   },

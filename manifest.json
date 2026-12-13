@@ -1,6 +1,6 @@
 {
- "version": 52,
- "notes": "Clean UI polish (native hooks)",
+ "version": 53,
+ "notes": "Clean UI v53: soft-lock fixes, daily reward, token kit buy",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -549,14 +549,14 @@
   {
    "path": "f7ab989078bf61e4/libvc2.so",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
-   "sha256": "d9ef1143934377176eb3fc1ebeee74cb28cb0f38e24698d5754bda271cd4a8bb",
+   "sha256": "124b7b58b8d7fa62e971d5108790e841f3b191ebb390a7d99574cd5637260d66",
    "build": "f7ab989078bf61e4",
    "name": "libvc2.so"
   },
   {
    "path": "f7ab989078bf61e4/patches.bin",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/patches.bin",
-   "sha256": "35c714375bd3ab75517f6f28563b113ca7a713a64b0fe3b3e0096990db8516be",
+   "sha256": "74ff5297cda3297ff57aa738a85cea33a315dc6798bd7a11586fde6fc199ce55",
    "build": "f7ab989078bf61e4",
    "name": "patches.bin"
   },

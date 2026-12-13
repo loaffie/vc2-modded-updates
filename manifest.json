@@ -1,6 +1,6 @@
 {
- "version": 51,
- "notes": "Floor 35 ending: centred runner, steady camera, glass shards, hatch jump and tuck fixes",
+ "version": 52,
+ "notes": "Clean UI polish (native hooks)",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -546,6 +546,20 @@
   }
  ],
  "native": [
+  {
+   "path": "f7ab989078bf61e4/libvc2.so",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
+   "sha256": "d9ef1143934377176eb3fc1ebeee74cb28cb0f38e24698d5754bda271cd4a8bb",
+   "build": "f7ab989078bf61e4",
+   "name": "libvc2.so"
+  },
+  {
+   "path": "f7ab989078bf61e4/patches.bin",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/patches.bin",
+   "sha256": "35c714375bd3ab75517f6f28563b113ca7a713a64b0fe3b3e0096990db8516be",
+   "build": "f7ab989078bf61e4",
+   "name": "patches.bin"
+  },
   {
    "path": "aa211f65f3153f78/libvc2.so",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/aa211f65f3153f78/libvc2.so",

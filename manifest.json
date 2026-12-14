@@ -1,6 +1,6 @@
 {
- "version": 57,
- "notes": "v57: Buy more opens the Upgrade Kit menu (1 kit 750, 3 kits 2000 tokens)",
+ "version": 58,
+ "notes": "v58: HUD and menus clear of screen edges and camera holes, zone background fills wide screens, endless energy",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -577,14 +577,14 @@
   {
    "path": "f7ab989078bf61e4/libvc2.so",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
-   "sha256": "4f3fdbf8a5d279bfa2d9221af16e14b54eb8d57eb2a597d3e15777e7ce28d3da",
+   "sha256": "516362cf305788e97fde2a276b285da864d4cd1b315156968c865dc00444f798",
    "build": "f7ab989078bf61e4",
    "name": "libvc2.so"
   },
   {
    "path": "f7ab989078bf61e4/patches.bin",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/patches.bin",
-   "sha256": "113f1cba94c72313ab71f1db6fcd56225508e9eb13718fc0fb8a7c2b0f3fcdd7",
+   "sha256": "8a688be2e34dfff4c68f1b2af6a2e688b9b588d0a70956b0a5d75113a816922e",
    "build": "f7ab989078bf61e4",
    "name": "patches.bin"
   }

@@ -496,6 +496,7 @@ CommonRoom:
           BoxContent:
             ServerQuest:
               Conditions: 
+              - {ConditionType: ValuesEqual, Values: ['?getUserProperties[Zones].Current', 'Zone2']}
               - {ConditionType: CounterRange, Name: ServerError, Namespace: ST_Quests, Min: 1}
               - {ConditionType: CounterRange, Name: ST_Floor, Min: '?getBalance[Quests,ServerError,MinFloor]', Max: '?getBalance[Quests,ServerError,MaxFloor]'}
               Set: 1
@@ -532,6 +533,7 @@ CommonRoom:
                     Not: {}
             ReadjustScanner:
               Conditions: 
+              - {ConditionType: ValuesEqual, Values: ['?getUserProperties[Zones].Current', 'Zone2']}
               - {ConditionType: CounterRange, Name: ReadjustScanner, Namespace: ST_Quests, Min: 1}
               - {ConditionType: CounterRange, Name: ST_Floor, Equal: '?getBalance[Quests,ReadjustScanner,Floor]'}
               - {ConditionType: CounterRange, Name: Server, Namespace: ST_SelectedGeneratorLabels, Max: '{?getBalance[Quests,ReadjustScanner,DevicesCount] - 1}'}

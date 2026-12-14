@@ -1,6 +1,6 @@
 {
- "version": 60,
- "notes": "v60: no memory clean-up pauses mid-run or on the loading screen after the elevator (done once at floor start), clearer stutter log, plus v59 stutter log and v58 screen fit and endless energy",
+ "version": 61,
+ "notes": "v61: chapter 1 floors no longer come up empty while the Server Error assignment is running (server rooms only exist in chapter 2), plus v60 smoother runs",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -75,12 +75,12 @@
   {
    "path": "gamedata/generator_data/default/generator",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator",
-   "sha256": "ab873c066133b946ada9661295b0718c83df32d20cf546706653af4be0217dc6"
+   "sha256": "fcbeb8f3a7a33e9f977b73a64416a7f68f38184385c0607c37e65ff74e5c530b"
   },
   {
    "path": "gamedata/generator_data/default/generator.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator.yaml",
-   "sha256": "ab873c066133b946ada9661295b0718c83df32d20cf546706653af4be0217dc6"
+   "sha256": "fcbeb8f3a7a33e9f977b73a64416a7f68f38184385c0607c37e65ff74e5c530b"
   },
   {
    "path": "gamedata/generator_data/default/quests",

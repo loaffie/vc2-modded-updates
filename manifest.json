@@ -1,6 +1,6 @@
 {
- "version": 55,
- "notes": "Clean UI v55: Buy more popup text and tokens",
+ "version": 56,
+ "notes": "v56: floor-load stutter fix restored",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -11,6 +11,36 @@
    "path": "gamedata/text/localization/lan_en_us.yaml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
    "sha256": "5b5c243267ca7844d8041084d22c34c6edd1de4c72376a66aa8990541ba7c06d"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
+   "sha256": "2fa810f0b1b693b182d1f9ef8ad3f978ca8db7cf8b5a2c2d2a00a4f859c432a6"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
+   "sha256": "2fa810f0b1b693b182d1f9ef8ad3f978ca8db7cf8b5a2c2d2a00a4f859c432a6"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
+   "sha256": "87fa851d1c92723879f42eb832fdb055abea7ec4d525ae49bd79665dc1c82be8"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
+   "sha256": "87fa851d1c92723879f42eb832fdb055abea7ec4d525ae49bd79665dc1c82be8"
+  },
+  {
+   "path": "gamedata/run_data/libraries/moves_new",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new",
+   "sha256": "a9dbbe44ff830f19e7bd93c7ddcc00b7f0a3a038cbfefdecef9004d7a7581ad3"
+  },
+  {
+   "path": "gamedata/run_data/libraries/moves_new.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
+   "sha256": "a9dbbe44ff830f19e7bd93c7ddcc00b7f0a3a038cbfefdecef9004d7a7581ad3"
   },
   {
    "path": "gamedata/generator_data/zone2/pre_process",
@@ -121,49 +151,9 @@
    "path": "gamedata/animations/cs_f35_hold.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_f35_hold.bytes",
    "sha256": "5db23d783fdb0c5b6cf066d12b6726ef1d52e8bc59ad85ff55d0dde3eae20713"
-  },
-  {
-   "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
-   "sha256": "2fa810f0b1b693b182d1f9ef8ad3f978ca8db7cf8b5a2c2d2a00a4f859c432a6"
-  },
-  {
-   "path": "gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending.xml",
-   "sha256": "2fa810f0b1b693b182d1f9ef8ad3f978ca8db7cf8b5a2c2d2a00a4f859c432a6"
-  },
-  {
-   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "87fa851d1c92723879f42eb832fdb055abea7ec4d525ae49bd79665dc1c82be8"
-  },
-  {
-   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "87fa851d1c92723879f42eb832fdb055abea7ec4d525ae49bd79665dc1c82be8"
-  },
-  {
-   "path": "gamedata/run_data/libraries/moves_new",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new",
-   "sha256": "a9dbbe44ff830f19e7bd93c7ddcc00b7f0a3a038cbfefdecef9004d7a7581ad3"
-  },
-  {
-   "path": "gamedata/run_data/libraries/moves_new.xml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
-   "sha256": "a9dbbe44ff830f19e7bd93c7ddcc00b7f0a3a038cbfefdecef9004d7a7581ad3"
   }
  ],
  "test_files": [
-  {
-   "path": "gamedata/sounds/sounds",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/sounds/sounds",
-   "sha256": "577d238a98095f5715e4eeaebe702e101d1cea9ae20965a3c92b59a120702a65"
-  },
-  {
-   "path": "gamedata/sounds/sounds.xml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/sounds/sounds.xml",
-   "sha256": "577d238a98095f5715e4eeaebe702e101d1cea9ae20965a3c92b59a120702a65"
-  },
   {
    "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_alarm.wav",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_alarm.wav",
@@ -218,6 +208,16 @@
    "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
    "sha256": "efb00d9b3c873e5c6b1fe811eca7c6662de937531cdd57de4cd435b04181a5d8"
+  },
+  {
+   "path": "gamedata/sounds/sounds",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/sounds/sounds",
+   "sha256": "577d238a98095f5715e4eeaebe702e101d1cea9ae20965a3c92b59a120702a65"
+  },
+  {
+   "path": "gamedata/sounds/sounds.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/sounds/sounds.xml",
+   "sha256": "577d238a98095f5715e4eeaebe702e101d1cea9ae20965a3c92b59a120702a65"
   },
   {
    "path": "vc2art/vc2.gem_alarm_glow.png",
@@ -547,20 +547,6 @@
  ],
  "native": [
   {
-   "path": "f7ab989078bf61e4/libvc2.so",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
-   "sha256": "879536a526f6b0ff3f065b2c211f5ddfea2b9dd72c090b2e8c9166e8bbcf5db9",
-   "build": "f7ab989078bf61e4",
-   "name": "libvc2.so"
-  },
-  {
-   "path": "f7ab989078bf61e4/patches.bin",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/patches.bin",
-   "sha256": "74ff5297cda3297ff57aa738a85cea33a315dc6798bd7a11586fde6fc199ce55",
-   "build": "f7ab989078bf61e4",
-   "name": "patches.bin"
-  },
-  {
    "path": "aa211f65f3153f78/libvc2.so",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/aa211f65f3153f78/libvc2.so",
    "sha256": "4a181bf73e05f9b813f08f85582d2c380592cf366533dee4ab0441c07a8a5511",
@@ -586,6 +572,20 @@
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/7f0047564cca231a/patches.bin",
    "sha256": "1a00af311fe9598a89010509c7ef2c743bea66a445ea5ccca95eb2f16cd39229",
    "build": "7f0047564cca231a",
+   "name": "patches.bin"
+  },
+  {
+   "path": "f7ab989078bf61e4/libvc2.so",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
+   "sha256": "879536a526f6b0ff3f065b2c211f5ddfea2b9dd72c090b2e8c9166e8bbcf5db9",
+   "build": "f7ab989078bf61e4",
+   "name": "libvc2.so"
+  },
+  {
+   "path": "f7ab989078bf61e4/patches.bin",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/patches.bin",
+   "sha256": "113f1cba94c72313ab71f1db6fcd56225508e9eb13718fc0fb8a7c2b0f3fcdd7",
+   "build": "f7ab989078bf61e4",
    "name": "patches.bin"
   }
  ]

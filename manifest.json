@@ -1,6 +1,6 @@
 {
- "version": 56,
- "notes": "v56: floor-load stutter fix restored",
+ "version": 57,
+ "notes": "v57: Buy more opens the Upgrade Kit menu (1 kit 750, 3 kits 2000 tokens)",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -577,7 +577,7 @@
   {
    "path": "f7ab989078bf61e4/libvc2.so",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
-   "sha256": "879536a526f6b0ff3f065b2c211f5ddfea2b9dd72c090b2e8c9166e8bbcf5db9",
+   "sha256": "4f3fdbf8a5d279bfa2d9221af16e14b54eb8d57eb2a597d3e15777e7ce28d3da",
    "build": "f7ab989078bf61e4",
    "name": "libvc2.so"
   },

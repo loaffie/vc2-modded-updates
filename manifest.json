@@ -1,6 +1,6 @@
 {
- "version": 61,
- "notes": "v61: chapter 1 floors no longer come up empty while the Server Error assignment is running (server rooms only exist in chapter 2), plus v60 smoother runs",
+ "version": 62,
+ "notes": "v62: no memory clean-up as the elevator ride ends (it now happens inside the floor-start load), plus v61 chapter 1 floor fix and v60 smoother runs",
  "files": [
   {
    "path": "gamedata/text/localization/lan_en_us",
@@ -577,7 +577,7 @@
   {
    "path": "f7ab989078bf61e4/libvc2.so",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
-   "sha256": "b4ea269f04fa96b321f339e1e84cf4c3b43ea0fa8f8be7131677b29d8264be54",
+   "sha256": "2708da44f07fd4e19bff82a76902d5fc8b52e7a82f1f8044b365503f7986de19",
    "build": "f7ab989078bf61e4",
    "name": "libvc2.so"
   },

@@ -1,7 +1,17 @@
 {
- "version": 59,
- "notes": "v59: stutter log (finds what causes slow frames in runs and at floor ends), plus v58 screen fit and endless energy",
+ "version": 60,
+ "notes": "v60: no memory clean-up pauses mid-run or on the loading screen after the elevator (done once at floor start), clearer stutter log, plus v59 stutter log and v58 screen fit and endless energy",
  "files": [
+  {
+   "path": "gamedata/text/localization/lan_en_us",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us",
+   "sha256": "5b5c243267ca7844d8041084d22c34c6edd1de4c72376a66aa8990541ba7c06d"
+  },
+  {
+   "path": "gamedata/text/localization/lan_en_us.yaml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
+   "sha256": "5b5c243267ca7844d8041084d22c34c6edd1de4c72376a66aa8990541ba7c06d"
+  },
   {
    "path": "gamedata/run_data/rooms/zone_2/vc2_ending",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/rooms/zone_2/vc2_ending",
@@ -31,6 +41,56 @@
    "path": "gamedata/run_data/libraries/moves_new.xml",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/run_data/libraries/moves_new.xml",
    "sha256": "a9dbbe44ff830f19e7bd93c7ddcc00b7f0a3a038cbfefdecef9004d7a7581ad3"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/pre_process",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/pre_process",
+   "sha256": "faa7a30cef016c02590ee3b5e9a82a3cbf50b44f12d300f275b48114e58b87c0"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/pre_process.yaml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/pre_process.yaml",
+   "sha256": "faa7a30cef016c02590ee3b5e9a82a3cbf50b44f12d300f275b48114e58b87c0"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/room_properties",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties",
+   "sha256": "f7306a7fb83bac601b57bd37105e1b83987ffa87d4c2b6639439d780bc491151"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/room_properties.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties.xml",
+   "sha256": "f7306a7fb83bac601b57bd37105e1b83987ffa87d4c2b6639439d780bc491151"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/zone_balance",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/zone_balance",
+   "sha256": "87f18136ac08bde9ddcd1e7d78d24ba5bb975b4be60262cb39268d9fc3d2a2b4"
+  },
+  {
+   "path": "gamedata/generator_data/zone2/zone_balance.yaml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/zone_balance.yaml",
+   "sha256": "87f18136ac08bde9ddcd1e7d78d24ba5bb975b4be60262cb39268d9fc3d2a2b4"
+  },
+  {
+   "path": "gamedata/generator_data/default/generator",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator",
+   "sha256": "ab873c066133b946ada9661295b0718c83df32d20cf546706653af4be0217dc6"
+  },
+  {
+   "path": "gamedata/generator_data/default/generator.yaml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator.yaml",
+   "sha256": "ab873c066133b946ada9661295b0718c83df32d20cf546706653af4be0217dc6"
+  },
+  {
+   "path": "gamedata/generator_data/default/quests",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
+   "sha256": "94b1d34348d997bddd4274fa3b6b768d8ad9d29f00ad4d0015ee45425697bc04"
+  },
+  {
+   "path": "gamedata/generator_data/default/quests.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
+   "sha256": "94b1d34348d997bddd4274fa3b6b768d8ad9d29f00ad4d0015ee45425697bc04"
   },
   {
    "path": "gamedata/animations/cs_end_defiant.bytes",
@@ -91,69 +151,74 @@
    "path": "gamedata/animations/cs_f35_hold.bytes",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/animations/cs_f35_hold.bytes",
    "sha256": "5db23d783fdb0c5b6cf066d12b6726ef1d52e8bc59ad85ff55d0dde3eae20713"
-  },
-  {
-   "path": "gamedata/text/localization/lan_en_us",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us",
-   "sha256": "5b5c243267ca7844d8041084d22c34c6edd1de4c72376a66aa8990541ba7c06d"
-  },
-  {
-   "path": "gamedata/text/localization/lan_en_us.yaml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/text/localization/lan_en_us.yaml",
-   "sha256": "5b5c243267ca7844d8041084d22c34c6edd1de4c72376a66aa8990541ba7c06d"
-  },
-  {
-   "path": "gamedata/generator_data/zone2/pre_process",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/pre_process",
-   "sha256": "faa7a30cef016c02590ee3b5e9a82a3cbf50b44f12d300f275b48114e58b87c0"
-  },
-  {
-   "path": "gamedata/generator_data/zone2/pre_process.yaml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/pre_process.yaml",
-   "sha256": "faa7a30cef016c02590ee3b5e9a82a3cbf50b44f12d300f275b48114e58b87c0"
-  },
-  {
-   "path": "gamedata/generator_data/zone2/room_properties",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties",
-   "sha256": "f7306a7fb83bac601b57bd37105e1b83987ffa87d4c2b6639439d780bc491151"
-  },
-  {
-   "path": "gamedata/generator_data/zone2/room_properties.xml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/room_properties.xml",
-   "sha256": "f7306a7fb83bac601b57bd37105e1b83987ffa87d4c2b6639439d780bc491151"
-  },
-  {
-   "path": "gamedata/generator_data/zone2/zone_balance",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/zone_balance",
-   "sha256": "87f18136ac08bde9ddcd1e7d78d24ba5bb975b4be60262cb39268d9fc3d2a2b4"
-  },
-  {
-   "path": "gamedata/generator_data/zone2/zone_balance.yaml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/zone2/zone_balance.yaml",
-   "sha256": "87f18136ac08bde9ddcd1e7d78d24ba5bb975b4be60262cb39268d9fc3d2a2b4"
-  },
-  {
-   "path": "gamedata/generator_data/default/generator",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator",
-   "sha256": "ab873c066133b946ada9661295b0718c83df32d20cf546706653af4be0217dc6"
-  },
-  {
-   "path": "gamedata/generator_data/default/generator.yaml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/generator.yaml",
-   "sha256": "ab873c066133b946ada9661295b0718c83df32d20cf546706653af4be0217dc6"
-  },
-  {
-   "path": "gamedata/generator_data/default/quests",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests",
-   "sha256": "94b1d34348d997bddd4274fa3b6b768d8ad9d29f00ad4d0015ee45425697bc04"
-  },
-  {
-   "path": "gamedata/generator_data/default/quests.xml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/files/gamedata/generator_data/default/quests.xml",
-   "sha256": "94b1d34348d997bddd4274fa3b6b768d8ad9d29f00ad4d0015ee45425697bc04"
   }
  ],
  "test_files": [
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_alarm.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_alarm.wav",
+   "sha256": "f5564a72c47d1f9665caa6bf964dc46a77ac68d94a25b8faef440deb691bb83b"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_console_on.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_console_on.wav",
+   "sha256": "a5d4e0244a78fe35104b5c06c4d65128d17c773ac2a28ba22f84b0197e42eb53"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_crack.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_crack.wav",
+   "sha256": "9940994b5320aa496fd17f8de0f686ab65d4435bde3fc4e33e078afe64cfa2f5"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_knock.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_knock.wav",
+   "sha256": "2038d8f4569cd536eb4568da50711e1a30d1d89b4dad9a3d2b5a68f4592cbdfb"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_seal.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_seal.wav",
+   "sha256": "0474931a769c0c23fc3c6aa07606c3ae8d0c81b4b150407bf9cc9cbb82389f73"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_shatter.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_shatter.wav",
+   "sha256": "9f6439c498b8bf0080c12dd2545f7eb8447ecd9a9dd1899e481715e605cbf8db"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_hatch_open.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_hatch_open.wav",
+   "sha256": "90a13393ef58597e1eb79ff6c122a1154e3f31788d1dec5a4a1398f3900855d7"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_latch_fail.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_latch_fail.wav",
+   "sha256": "b6e1f3369d1009ccee04711eb199930429b8507613ef432aaf975a8b79710a63"
+  },
+  {
+   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_scan.wav",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_scan.wav",
+   "sha256": "a81bcafbb6b8f72c3365710c54b669b44f1b31bd650551c5c53ebc8c34ba89f7"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
+   "sha256": "efb00d9b3c873e5c6b1fe811eca7c6662de937531cdd57de4cd435b04181a5d8"
+  },
+  {
+   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
+   "sha256": "efb00d9b3c873e5c6b1fe811eca7c6662de937531cdd57de4cd435b04181a5d8"
+  },
+  {
+   "path": "gamedata/sounds/sounds",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/sounds/sounds",
+   "sha256": "577d238a98095f5715e4eeaebe702e101d1cea9ae20965a3c92b59a120702a65"
+  },
+  {
+   "path": "gamedata/sounds/sounds.xml",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/sounds/sounds.xml",
+   "sha256": "577d238a98095f5715e4eeaebe702e101d1cea9ae20965a3c92b59a120702a65"
+  },
   {
    "path": "vc2art/vc2.gem_alarm_glow.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_alarm_glow.png",
@@ -478,71 +543,6 @@
    "path": "vc2art/vc2.gem_wipe_wash.png",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/vc2art/vc2.gem_wipe_wash.png",
    "sha256": "050c6921e49d436aad04d72704dd74ad3eb001b0338edc1ed17c77e3019b444f"
-  },
-  {
-   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_alarm.wav",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_alarm.wav",
-   "sha256": "f5564a72c47d1f9665caa6bf964dc46a77ac68d94a25b8faef440deb691bb83b"
-  },
-  {
-   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_console_on.wav",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_console_on.wav",
-   "sha256": "a5d4e0244a78fe35104b5c06c4d65128d17c773ac2a28ba22f84b0197e42eb53"
-  },
-  {
-   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_crack.wav",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_crack.wav",
-   "sha256": "9940994b5320aa496fd17f8de0f686ab65d4435bde3fc4e33e078afe64cfa2f5"
-  },
-  {
-   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_knock.wav",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_knock.wav",
-   "sha256": "2038d8f4569cd536eb4568da50711e1a30d1d89b4dad9a3d2b5a68f4592cbdfb"
-  },
-  {
-   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_seal.wav",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_seal.wav",
-   "sha256": "0474931a769c0c23fc3c6aa07606c3ae8d0c81b4b150407bf9cc9cbb82389f73"
-  },
-  {
-   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_glass_shatter.wav",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_glass_shatter.wav",
-   "sha256": "9f6439c498b8bf0080c12dd2545f7eb8447ecd9a9dd1899e481715e605cbf8db"
-  },
-  {
-   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_hatch_open.wav",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_hatch_open.wav",
-   "sha256": "90a13393ef58597e1eb79ff6c122a1154e3f31788d1dec5a4a1398f3900855d7"
-  },
-  {
-   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_latch_fail.wav",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_latch_fail.wav",
-   "sha256": "b6e1f3369d1009ccee04711eb199930429b8507613ef432aaf975a8b79710a63"
-  },
-  {
-   "path": "gamedata/Resources/gamedata/sounds/vc2/vc2_scan.wav",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/Resources/gamedata/sounds/vc2/vc2_scan.wav",
-   "sha256": "a81bcafbb6b8f72c3365710c54b669b44f1b31bd650551c5c53ebc8c34ba89f7"
-  },
-  {
-   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end",
-   "sha256": "efb00d9b3c873e5c6b1fe811eca7c6662de937531cdd57de4cd435b04181a5d8"
-  },
-  {
-   "path": "gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/run_data/rooms/zone_2/vc2_floor35_end.xml",
-   "sha256": "efb00d9b3c873e5c6b1fe811eca7c6662de937531cdd57de4cd435b04181a5d8"
-  },
-  {
-   "path": "gamedata/sounds/sounds",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/sounds/sounds",
-   "sha256": "577d238a98095f5715e4eeaebe702e101d1cea9ae20965a3c92b59a120702a65"
-  },
-  {
-   "path": "gamedata/sounds/sounds.xml",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/test/gamedata/sounds/sounds.xml",
-   "sha256": "577d238a98095f5715e4eeaebe702e101d1cea9ae20965a3c92b59a120702a65"
   }
  ],
  "native": [
@@ -561,20 +561,6 @@
    "name": "patches.bin"
   },
   {
-   "path": "f7ab989078bf61e4/libvc2.so",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
-   "sha256": "bc370bf42099e23c4969849e72291bcefad1cffb8a8a842ce154b7435e1b55bd",
-   "build": "f7ab989078bf61e4",
-   "name": "libvc2.so"
-  },
-  {
-   "path": "f7ab989078bf61e4/patches.bin",
-   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/patches.bin",
-   "sha256": "dd58064a3d748a25653c5252731e103cec750973591204153a2f0b83f7e74756",
-   "build": "f7ab989078bf61e4",
-   "name": "patches.bin"
-  },
-  {
    "path": "7f0047564cca231a/libvc2.so",
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/7f0047564cca231a/libvc2.so",
    "sha256": "4a181bf73e05f9b813f08f85582d2c380592cf366533dee4ab0441c07a8a5511",
@@ -586,6 +572,20 @@
    "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/7f0047564cca231a/patches.bin",
    "sha256": "1a00af311fe9598a89010509c7ef2c743bea66a445ea5ccca95eb2f16cd39229",
    "build": "7f0047564cca231a",
+   "name": "patches.bin"
+  },
+  {
+   "path": "f7ab989078bf61e4/libvc2.so",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/libvc2.so",
+   "sha256": "b4ea269f04fa96b321f339e1e84cf4c3b43ea0fa8f8be7131677b29d8264be54",
+   "build": "f7ab989078bf61e4",
+   "name": "libvc2.so"
+  },
+  {
+   "path": "f7ab989078bf61e4/patches.bin",
+   "url": "https://raw.githubusercontent.com/loaffie/vc2-modded-updates/main/native/f7ab989078bf61e4/patches.bin",
+   "sha256": "1e597765a2ad3a6cb9370b8b6ebb7349390eaec2d863b16bc655d5b1f95c469b",
+   "build": "f7ab989078bf61e4",
    "name": "patches.bin"
   }
  ]
